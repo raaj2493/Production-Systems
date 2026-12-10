@@ -1,0 +1,9 @@
+
+# Java / JDK & Build Artifacts
+*jdk*/
+*.dll
+*.exe
+*.apk
+*.jar
+build/
+.gradle/
