@@ -1,0 +1,380 @@
+Rust HTTP server listening on 127.0.0.1:8082
+Workers: 50
+Queue capacity: 100
+Accepted connection: 127.0.0.1:61980
+HTTP parsing error: unexpected EOF while reading line
+Accepted connection: 127.0.0.1:61981
+Accepted connection: 127.0.0.1:61982
+Accepted connection: 127.0.0.1:61983
+Accepted connection: 127.0.0.1:61984
+Accepted connection: 127.0.0.1:61985
+Accepted connection: 127.0.0.1:61986
+Accepted connection: 127.0.0.1:61987
+Accepted connection: 127.0.0.1:61988
+Accepted connection: 127.0.0.1:61989
+Accepted connection: 127.0.0.1:61990
+Accepted connection: 127.0.0.1:61991
+Accepted connection: 127.0.0.1:61992
+Accepted connection: 127.0.0.1:61993
+Accepted connection: 127.0.0.1:61994
+Accepted connection: 127.0.0.1:61995
+Accepted connection: 127.0.0.1:61996
+Accepted connection: 127.0.0.1:61997
+Accepted connection: 127.0.0.1:61998
+Accepted connection: 127.0.0.1:61999
+Accepted connection: 127.0.0.1:62000
+Accepted connection: 127.0.0.1:62001
+Accepted connection: 127.0.0.1:62002
+Accepted connection: 127.0.0.1:62003
+Accepted connection: 127.0.0.1:62004
+Accepted connection: 127.0.0.1:62005
+Accepted connection: 127.0.0.1:62006
+Accepted connection: 127.0.0.1:62007
+Accepted connection: 127.0.0.1:62008
+Accepted connection: 127.0.0.1:62009
+Accepted connection: 127.0.0.1:62010
+Accepted connection: 127.0.0.1:62011
+Accepted connection: 127.0.0.1:62012
+Accepted connection: 127.0.0.1:62013
+Accepted connection: 127.0.0.1:62014
+Accepted connection: 127.0.0.1:62015
+Accepted connection: 127.0.0.1:62016
+Accepted connection: 127.0.0.1:62017
+Accepted connection: 127.0.0.1:62018
+Accepted connection: 127.0.0.1:62019
+Accepted connection: 127.0.0.1:62020
+Accepted connection: 127.0.0.1:62021
+Accepted connection: 127.0.0.1:62022
+Accepted connection: 127.0.0.1:62023
+Accepted connection: 127.0.0.1:62024
+Accepted connection: 127.0.0.1:62025
+Accepted connection: 127.0.0.1:62026
+Accepted connection: 127.0.0.1:62027
+Accepted connection: 127.0.0.1:62028
+Accepted connection: 127.0.0.1:62029
+Accepted connection: 127.0.0.1:62030
+Accepted connection: 127.0.0.1:62031
+Accepted connection: 127.0.0.1:62032
+Accepted connection: 127.0.0.1:62033
+Accepted connection: 127.0.0.1:62034
+Accepted connection: 127.0.0.1:62035
+Accepted connection: 127.0.0.1:62036
+Accepted connection: 127.0.0.1:62037
+Accepted connection: 127.0.0.1:62038
+Accepted connection: 127.0.0.1:62039
+Accepted connection: 127.0.0.1:62040
+Accepted connection: 127.0.0.1:62041
+Accepted connection: 127.0.0.1:62042
+Accepted connection: 127.0.0.1:62043
+Accepted connection: 127.0.0.1:62044
+Accepted connection: 127.0.0.1:62045
+Accepted connection: 127.0.0.1:62046
+Accepted connection: 127.0.0.1:62047
+Accepted connection: 127.0.0.1:62048
+Accepted connection: 127.0.0.1:62049
+Accepted connection: 127.0.0.1:62050
+Accepted connection: 127.0.0.1:62051
+Accepted connection: 127.0.0.1:62052
+Accepted connection: 127.0.0.1:62053
+Accepted connection: 127.0.0.1:62054
+Accepted connection: 127.0.0.1:62055
+Accepted connection: 127.0.0.1:62056
+Accepted connection: 127.0.0.1:62057
+Accepted connection: 127.0.0.1:62058
+Accepted connection: 127.0.0.1:62059
+Accepted connection: 127.0.0.1:62060
+Accepted connection: 127.0.0.1:62061
+Accepted connection: 127.0.0.1:62062
+Accepted connection: 127.0.0.1:62063
+Accepted connection: 127.0.0.1:62064
+Accepted connection: 127.0.0.1:62065
+Accepted connection: 127.0.0.1:62066
+Accepted connection: 127.0.0.1:62067
+Accepted connection: 127.0.0.1:62068
+Accepted connection: 127.0.0.1:62069
+Accepted connection: 127.0.0.1:62070
+Accepted connection: 127.0.0.1:62071
+Accepted connection: 127.0.0.1:62072
+Accepted connection: 127.0.0.1:62073
+Accepted connection: 127.0.0.1:62074
+Accepted connection: 127.0.0.1:62075
+Accepted connection: 127.0.0.1:62076
+Accepted connection: 127.0.0.1:62077
+Accepted connection: 127.0.0.1:62078
+Accepted connection: 127.0.0.1:62079
+Accepted connection: 127.0.0.1:62080
+Accepted connection: 127.0.0.1:62081
+Accepted connection: 127.0.0.1:62082
+Accepted connection: 127.0.0.1:62083
+Accepted connection: 127.0.0.1:62084
+Accepted connection: 127.0.0.1:62085
+Accepted connection: 127.0.0.1:62086
+Accepted connection: 127.0.0.1:62087
+Accepted connection: 127.0.0.1:62088
+Accepted connection: 127.0.0.1:62089
+Accepted connection: 127.0.0.1:62090
+Accepted connection: 127.0.0.1:62091
+Accepted connection: 127.0.0.1:62092
+Accepted connection: 127.0.0.1:62093
+Accepted connection: 127.0.0.1:62094
+Accepted connection: 127.0.0.1:62095
+Accepted connection: 127.0.0.1:62096
+Accepted connection: 127.0.0.1:62097
+Accepted connection: 127.0.0.1:62098
+Accepted connection: 127.0.0.1:62099
+Accepted connection: 127.0.0.1:62100
+Accepted connection: 127.0.0.1:62101
+Accepted connection: 127.0.0.1:62102
+Accepted connection: 127.0.0.1:62103
+Accepted connection: 127.0.0.1:62104
+Accepted connection: 127.0.0.1:62105
+Accepted connection: 127.0.0.1:62106
+Accepted connection: 127.0.0.1:62107
+Accepted connection: 127.0.0.1:62108
+Accepted connection: 127.0.0.1:62109
+Accepted connection: 127.0.0.1:62110
+Accepted connection: 127.0.0.1:62111
+Accepted connection: 127.0.0.1:62112
+Accepted connection: 127.0.0.1:62113
+Accepted connection: 127.0.0.1:62114
+Accepted connection: 127.0.0.1:62115
+Accepted connection: 127.0.0.1:62116
+Accepted connection: 127.0.0.1:62117
+Accepted connection: 127.0.0.1:62118
+Accepted connection: 127.0.0.1:62119
+Accepted connection: 127.0.0.1:62120
+Accepted connection: 127.0.0.1:62121
+Accepted connection: 127.0.0.1:62122
+Accepted connection: 127.0.0.1:62123
+Accepted connection: 127.0.0.1:62124
+Accepted connection: 127.0.0.1:62125
+Accepted connection: 127.0.0.1:62126
+Accepted connection: 127.0.0.1:62127
+Accepted connection: 127.0.0.1:62128
+Accepted connection: 127.0.0.1:62129
+Accepted connection: 127.0.0.1:62130
+Accepted connection: 127.0.0.1:62133
+Queue full. Rejecting connection.
+Accepted connection: 127.0.0.1:62134
+Queue full. Rejecting connection.
+Accepted connection: 127.0.0.1:62135
+Queue full. Rejecting connection.
+Accepted connection: 127.0.0.1:62136
+Queue full. Rejecting connection.
+Accepted connection: 127.0.0.1:62137
+Queue full. Rejecting connection.
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+Accepted connection: 127.0.0.1:62144
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:62145
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:62146
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:62147
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:62148
+Request: GET /fast HTTP/1.1
+
+Shutdown signal received.
+Stopping accept loop.
+Waiting for workers to finish.
+Worker 18 stopped.
+Worker 20 stopped.
+Worker 14 stopped.
+Worker 11 stopped.
+Worker 19 stopped.
+Worker 2 stopped.
+Worker 15 stopped.
+Worker 23 stopped.
+Worker 10 stopped.
+Worker 29 stopped.
+Worker 26 stopped.
+Worker 22 stopped.
+Worker 44 stopped.
+Worker 24 stopped.
+Worker 41 stopped.
+Worker 38 stopped.
+Worker 30 stopped.
+Worker 25 stopped.
+Worker 31 stopped.
+Worker 46 stopped.
+Worker 1 stopped.
+Worker 17 stopped.
+Worker 7 stopped.
+Worker 43 stopped.
+Worker 9 stopped.
+Worker 32 stopped.
+Worker 13 stopped.
+Worker 28 stopped.
+Worker 34 stopped.
+Worker 27 stopped.
+Worker 12 stopped.
+Worker 33 stopped.
+Worker 4 stopped.
+Worker 39 stopped.
+Worker 40 stopped.
+Worker 35 stopped.
+Worker 47 stopped.
+Worker 16 stopped.
+Worker 8 stopped.
+Worker 36 stopped.
+Worker 3 stopped.
+Worker 0 stopped.
+Worker 48 stopped.
+Worker 5 stopped.
+Worker 42 stopped.
+Worker 21 stopped.
+Worker 45 stopped.
+Worker 49 stopped.
+Worker 37 stopped.
+Worker 6 stopped.
+Server shutdown complete.

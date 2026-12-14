@@ -1,0 +1,27 @@
+{
+  "label": "rust-c150-r1",
+  "addr": "127.0.0.1:8082",
+  "method": "GET",
+  "path": "/fast",
+  "total": 1500,
+  "concurrency": 150,
+  "successful": 548,
+  "failed": 952,
+  "status_counts": {
+    "200": 548
+  },
+  "error_counts": {
+    "conn_reset": 926,
+    "other_io": 26
+  },
+  "duration_sec": 0.147265417,
+  "throughput_rps": 3721.1723645884895,
+  "min_ms": 0.596,
+  "avg_ms": 35.041,
+  "stddev_ms": 24.437,
+  "p50_ms": 29.575,
+  "p90_ms": 71.25,
+  "p95_ms": 76.986,
+  "p99_ms": 86.198,
+  "max_ms": 98.512
+}

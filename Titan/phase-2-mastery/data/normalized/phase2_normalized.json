@@ -1,0 +1,2192 @@
+{
+  "exp1": {
+    "go": [
+      {
+        "attempted": 25,
+        "tcp_handshakes": 25,
+        "tcp_failures": 0,
+        "connect_avg_ms": 8.056,
+        "connect_max_ms": 9.372,
+        "held_immediate_503_or_closed": 0,
+        "held_still_open": 25,
+        "probe_200": 5,
+        "probe_503": 0,
+        "probe_other_or_err": 0,
+        "recovery_200": 5,
+        "probes": [
+          {
+            "status_code": 200,
+            "elapsed_ms": 1.125,
+            "error": null,
+            "body": "Fast response!"
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.987,
+            "error": null,
+            "body": "Fast response!"
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.828,
+            "error": null,
+            "body": "Fast response!"
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.668,
+            "error": null,
+            "body": "Fast response!"
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.466,
+            "error": null,
+            "body": "Fast response!"
+          }
+        ],
+        "recovery": [
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.486,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.269,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.235,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.21,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.245,
+            "error": null
+          }
+        ],
+        "connect_errors_sample": [],
+        "server": "go"
+      },
+      {
+        "attempted": 50,
+        "tcp_handshakes": 50,
+        "tcp_failures": 0,
+        "connect_avg_ms": 0.727,
+        "connect_max_ms": 1.709,
+        "held_immediate_503_or_closed": 0,
+        "held_still_open": 50,
+        "probe_200": 0,
+        "probe_503": 0,
+        "probe_other_or_err": 5,
+        "recovery_200": 5,
+        "probes": [
+          {
+            "status_code": null,
+            "elapsed_ms": 3503.263,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3503.331,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3502.595,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3502.595,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3502.439,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          }
+        ],
+        "recovery": [
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.61,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.249,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.218,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.236,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.187,
+            "error": null
+          }
+        ],
+        "connect_errors_sample": [],
+        "server": "go"
+      },
+      {
+        "attempted": 100,
+        "tcp_handshakes": 100,
+        "tcp_failures": 0,
+        "connect_avg_ms": 1.227,
+        "connect_max_ms": 3.499,
+        "held_immediate_503_or_closed": 0,
+        "held_still_open": 100,
+        "probe_200": 0,
+        "probe_503": 0,
+        "probe_other_or_err": 5,
+        "recovery_200": 5,
+        "probes": [
+          {
+            "status_code": null,
+            "elapsed_ms": 3502.006,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3501.519,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3501.816,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3501.635,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3501.109,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          }
+        ],
+        "recovery": [
+          {
+            "status_code": 200,
+            "elapsed_ms": 1.071,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.357,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.292,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.206,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.924,
+            "error": null
+          }
+        ],
+        "connect_errors_sample": [],
+        "server": "go"
+      },
+      {
+        "attempted": 125,
+        "tcp_handshakes": 125,
+        "tcp_failures": 0,
+        "connect_avg_ms": 2.007,
+        "connect_max_ms": 12.329,
+        "held_immediate_503_or_closed": 0,
+        "held_still_open": 125,
+        "probe_200": 0,
+        "probe_503": 0,
+        "probe_other_or_err": 5,
+        "recovery_200": 5,
+        "probes": [
+          {
+            "status_code": null,
+            "elapsed_ms": 3504.03,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3532.951,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3535.975,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3535.23,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3534.994,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          }
+        ],
+        "recovery": [
+          {
+            "status_code": 200,
+            "elapsed_ms": 19.224,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 3.797,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.864,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.709,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.723,
+            "error": null
+          }
+        ],
+        "connect_errors_sample": [],
+        "server": "go"
+      },
+      {
+        "attempted": 150,
+        "tcp_handshakes": 150,
+        "tcp_failures": 0,
+        "connect_avg_ms": 2.418,
+        "connect_max_ms": 12.922,
+        "held_immediate_503_or_closed": 0,
+        "held_still_open": 150,
+        "probe_200": 0,
+        "probe_503": 0,
+        "probe_other_or_err": 5,
+        "recovery_200": 5,
+        "probes": [
+          {
+            "status_code": null,
+            "elapsed_ms": 1.115,
+            "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 0.862,
+            "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 0.785,
+            "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 0.687,
+            "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 0.574,
+            "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+            "body": ""
+          }
+        ],
+        "recovery": [
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.879,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.474,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.347,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.24,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.24,
+            "error": null
+          }
+        ],
+        "connect_errors_sample": [],
+        "server": "go"
+      },
+      {
+        "attempted": 160,
+        "tcp_handshakes": 160,
+        "tcp_failures": 0,
+        "connect_avg_ms": 1.471,
+        "connect_max_ms": 4.35,
+        "held_immediate_503_or_closed": 10,
+        "held_still_open": 150,
+        "probe_200": 0,
+        "probe_503": 0,
+        "probe_other_or_err": 5,
+        "recovery_200": 5,
+        "probes": [
+          {
+            "status_code": null,
+            "elapsed_ms": 1.133,
+            "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 0.862,
+            "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 0.899,
+            "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 0.863,
+            "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 0.799,
+            "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+            "body": ""
+          }
+        ],
+        "recovery": [
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.513,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.243,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.223,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.223,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.168,
+            "error": null
+          }
+        ],
+        "connect_errors_sample": [],
+        "server": "go"
+      }
+    ],
+    "rust": [
+      {
+        "attempted": 25,
+        "tcp_handshakes": 25,
+        "tcp_failures": 0,
+        "connect_avg_ms": 0.702,
+        "connect_max_ms": 1.632,
+        "held_immediate_503_or_closed": 0,
+        "held_still_open": 25,
+        "probe_200": 5,
+        "probe_503": 0,
+        "probe_other_or_err": 0,
+        "recovery_200": 5,
+        "probes": [
+          {
+            "status_code": 200,
+            "elapsed_ms": 1.938,
+            "error": null,
+            "body": "Fast response"
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.902,
+            "error": null,
+            "body": "Fast response"
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.806,
+            "error": null,
+            "body": "Fast response"
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.576,
+            "error": null,
+            "body": "Fast response"
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.549,
+            "error": null,
+            "body": "Fast response"
+          }
+        ],
+        "recovery": [
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.621,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.201,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.374,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.263,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.233,
+            "error": null
+          }
+        ],
+        "connect_errors_sample": [],
+        "server": "rust"
+      },
+      {
+        "attempted": 50,
+        "tcp_handshakes": 50,
+        "tcp_failures": 0,
+        "connect_avg_ms": 0.852,
+        "connect_max_ms": 2.029,
+        "held_immediate_503_or_closed": 0,
+        "held_still_open": 50,
+        "probe_200": 0,
+        "probe_503": 0,
+        "probe_other_or_err": 5,
+        "recovery_200": 5,
+        "probes": [
+          {
+            "status_code": null,
+            "elapsed_ms": 3501.479,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3501.833,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3501.284,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3501.39,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3500.86,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          }
+        ],
+        "recovery": [
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.657,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.689,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.346,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.273,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.22,
+            "error": null
+          }
+        ],
+        "connect_errors_sample": [],
+        "server": "rust"
+      },
+      {
+        "attempted": 100,
+        "tcp_handshakes": 100,
+        "tcp_failures": 0,
+        "connect_avg_ms": 4.403,
+        "connect_max_ms": 27.396,
+        "held_immediate_503_or_closed": 0,
+        "held_still_open": 100,
+        "probe_200": 0,
+        "probe_503": 0,
+        "probe_other_or_err": 5,
+        "recovery_200": 5,
+        "probes": [
+          {
+            "status_code": null,
+            "elapsed_ms": 3508.9,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3502.341,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3501.782,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3501.851,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3501.816,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          }
+        ],
+        "recovery": [
+          {
+            "status_code": 200,
+            "elapsed_ms": 1.251,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.459,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.365,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.289,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.349,
+            "error": null
+          }
+        ],
+        "connect_errors_sample": [],
+        "server": "rust"
+      },
+      {
+        "attempted": 125,
+        "tcp_handshakes": 125,
+        "tcp_failures": 0,
+        "connect_avg_ms": 1.174,
+        "connect_max_ms": 4.681,
+        "held_immediate_503_or_closed": 0,
+        "held_still_open": 125,
+        "probe_200": 0,
+        "probe_503": 0,
+        "probe_other_or_err": 5,
+        "recovery_200": 5,
+        "probes": [
+          {
+            "status_code": null,
+            "elapsed_ms": 3504.04,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3501.635,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3505.488,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3501.773,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 3501.347,
+            "error": "TimeoutError: timed out",
+            "body": ""
+          }
+        ],
+        "recovery": [
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.816,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.287,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.3,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.292,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.291,
+            "error": null
+          }
+        ],
+        "connect_errors_sample": [],
+        "server": "rust"
+      },
+      {
+        "attempted": 150,
+        "tcp_handshakes": 150,
+        "tcp_failures": 0,
+        "connect_avg_ms": 1.637,
+        "connect_max_ms": 6.223,
+        "held_immediate_503_or_closed": 0,
+        "held_still_open": 150,
+        "probe_200": 0,
+        "probe_503": 0,
+        "probe_other_or_err": 5,
+        "recovery_200": 5,
+        "probes": [
+          {
+            "status_code": null,
+            "elapsed_ms": 1.306,
+            "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 1.133,
+            "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 0.771,
+            "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 0.95,
+            "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 0.788,
+            "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+            "body": ""
+          }
+        ],
+        "recovery": [
+          {
+            "status_code": 200,
+            "elapsed_ms": 1.067,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.275,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.218,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.205,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.197,
+            "error": null
+          }
+        ],
+        "connect_errors_sample": [],
+        "server": "rust"
+      },
+      {
+        "attempted": 160,
+        "tcp_handshakes": 160,
+        "tcp_failures": 0,
+        "connect_avg_ms": 1.35,
+        "connect_max_ms": 3.847,
+        "held_immediate_503_or_closed": 10,
+        "held_still_open": 150,
+        "probe_200": 0,
+        "probe_503": 1,
+        "probe_other_or_err": 4,
+        "recovery_200": 5,
+        "probes": [
+          {
+            "status_code": null,
+            "elapsed_ms": 1.37,
+            "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 1.06,
+            "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+            "body": ""
+          },
+          {
+            "status_code": 503,
+            "elapsed_ms": 0.774,
+            "error": null,
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 1.039,
+            "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+            "body": ""
+          },
+          {
+            "status_code": null,
+            "elapsed_ms": 0.866,
+            "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+            "body": ""
+          }
+        ],
+        "recovery": [
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.822,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 2.671,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.511,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.394,
+            "error": null
+          },
+          {
+            "status_code": 200,
+            "elapsed_ms": 0.337,
+            "error": null
+          }
+        ],
+        "connect_errors_sample": [],
+        "server": "rust"
+      }
+    ]
+  },
+  "exp2": {
+    "matrix": [
+      {
+        "server": "go",
+        "scenario": "no_data",
+        "slow_clients": 5,
+        "healthy_sent": 10,
+        "healthy_ok": 10,
+        "healthy_failed": 0,
+        "healthy_p50_ms": 2.123,
+        "healthy_p99_ms": 5.419,
+        "recovery_ok": 5
+      },
+      {
+        "server": "go",
+        "scenario": "no_data",
+        "slow_clients": 25,
+        "healthy_sent": 10,
+        "healthy_ok": 10,
+        "healthy_failed": 0,
+        "healthy_p50_ms": 1.393,
+        "healthy_p99_ms": 1.79,
+        "recovery_ok": 5
+      },
+      {
+        "server": "go",
+        "scenario": "no_data",
+        "slow_clients": 50,
+        "healthy_sent": 10,
+        "healthy_ok": 0,
+        "healthy_failed": 10,
+        "healthy_p50_ms": 0.0,
+        "healthy_p99_ms": 0.0,
+        "recovery_ok": 5
+      },
+      {
+        "server": "go",
+        "scenario": "partial_line",
+        "slow_clients": 5,
+        "healthy_sent": 10,
+        "healthy_ok": 10,
+        "healthy_failed": 0,
+        "healthy_p50_ms": 0.866,
+        "healthy_p99_ms": 2.007,
+        "recovery_ok": 5
+      },
+      {
+        "server": "go",
+        "scenario": "partial_line",
+        "slow_clients": 25,
+        "healthy_sent": 10,
+        "healthy_ok": 10,
+        "healthy_failed": 0,
+        "healthy_p50_ms": 1.817,
+        "healthy_p99_ms": 2.69,
+        "recovery_ok": 5
+      },
+      {
+        "server": "go",
+        "scenario": "partial_line",
+        "slow_clients": 50,
+        "healthy_sent": 10,
+        "healthy_ok": 0,
+        "healthy_failed": 10,
+        "healthy_p50_ms": 0.0,
+        "healthy_p99_ms": 0.0,
+        "recovery_ok": 5
+      },
+      {
+        "server": "go",
+        "scenario": "incomplete_headers",
+        "slow_clients": 5,
+        "healthy_sent": 10,
+        "healthy_ok": 10,
+        "healthy_failed": 0,
+        "healthy_p50_ms": 1.101,
+        "healthy_p99_ms": 1.861,
+        "recovery_ok": 5
+      },
+      {
+        "server": "go",
+        "scenario": "incomplete_headers",
+        "slow_clients": 25,
+        "healthy_sent": 10,
+        "healthy_ok": 10,
+        "healthy_failed": 0,
+        "healthy_p50_ms": 3.13,
+        "healthy_p99_ms": 6.225,
+        "recovery_ok": 5
+      },
+      {
+        "server": "go",
+        "scenario": "incomplete_headers",
+        "slow_clients": 50,
+        "healthy_sent": 10,
+        "healthy_ok": 0,
+        "healthy_failed": 10,
+        "healthy_p50_ms": 0.0,
+        "healthy_p99_ms": 0.0,
+        "recovery_ok": 5
+      },
+      {
+        "server": "go",
+        "scenario": "slow_body",
+        "slow_clients": 5,
+        "healthy_sent": 10,
+        "healthy_ok": 10,
+        "healthy_failed": 0,
+        "healthy_p50_ms": 1.416,
+        "healthy_p99_ms": 2.287,
+        "recovery_ok": 5
+      },
+      {
+        "server": "go",
+        "scenario": "slow_body",
+        "slow_clients": 25,
+        "healthy_sent": 10,
+        "healthy_ok": 10,
+        "healthy_failed": 0,
+        "healthy_p50_ms": 1.15,
+        "healthy_p99_ms": 2.361,
+        "recovery_ok": 5
+      },
+      {
+        "server": "go",
+        "scenario": "slow_body",
+        "slow_clients": 50,
+        "healthy_sent": 10,
+        "healthy_ok": 0,
+        "healthy_failed": 10,
+        "healthy_p50_ms": 0.0,
+        "healthy_p99_ms": 0.0,
+        "recovery_ok": 5
+      },
+      {
+        "server": "rust",
+        "scenario": "no_data",
+        "slow_clients": 5,
+        "healthy_sent": 10,
+        "healthy_ok": 10,
+        "healthy_failed": 0,
+        "healthy_p50_ms": 1.204,
+        "healthy_p99_ms": 1.951,
+        "recovery_ok": 5
+      },
+      {
+        "server": "rust",
+        "scenario": "no_data",
+        "slow_clients": 25,
+        "healthy_sent": 10,
+        "healthy_ok": 10,
+        "healthy_failed": 0,
+        "healthy_p50_ms": 0.866,
+        "healthy_p99_ms": 1.393,
+        "recovery_ok": 5
+      },
+      {
+        "server": "rust",
+        "scenario": "no_data",
+        "slow_clients": 50,
+        "healthy_sent": 10,
+        "healthy_ok": 0,
+        "healthy_failed": 10,
+        "healthy_p50_ms": 0.0,
+        "healthy_p99_ms": 0.0,
+        "recovery_ok": 5
+      },
+      {
+        "server": "rust",
+        "scenario": "partial_line",
+        "slow_clients": 5,
+        "healthy_sent": 10,
+        "healthy_ok": 10,
+        "healthy_failed": 0,
+        "healthy_p50_ms": 1.059,
+        "healthy_p99_ms": 2.3,
+        "recovery_ok": 5
+      },
+      {
+        "server": "rust",
+        "scenario": "partial_line",
+        "slow_clients": 25,
+        "healthy_sent": 10,
+        "healthy_ok": 10,
+        "healthy_failed": 0,
+        "healthy_p50_ms": 1.289,
+        "healthy_p99_ms": 2.232,
+        "recovery_ok": 5
+      },
+      {
+        "server": "rust",
+        "scenario": "partial_line",
+        "slow_clients": 50,
+        "healthy_sent": 10,
+        "healthy_ok": 0,
+        "healthy_failed": 10,
+        "healthy_p50_ms": 0.0,
+        "healthy_p99_ms": 0.0,
+        "recovery_ok": 5
+      },
+      {
+        "server": "rust",
+        "scenario": "incomplete_headers",
+        "slow_clients": 5,
+        "healthy_sent": 10,
+        "healthy_ok": 10,
+        "healthy_failed": 0,
+        "healthy_p50_ms": 1.958,
+        "healthy_p99_ms": 4.534,
+        "recovery_ok": 5
+      },
+      {
+        "server": "rust",
+        "scenario": "incomplete_headers",
+        "slow_clients": 25,
+        "healthy_sent": 10,
+        "healthy_ok": 10,
+        "healthy_failed": 0,
+        "healthy_p50_ms": 1.095,
+        "healthy_p99_ms": 2.113,
+        "recovery_ok": 5
+      },
+      {
+        "server": "rust",
+        "scenario": "incomplete_headers",
+        "slow_clients": 50,
+        "healthy_sent": 10,
+        "healthy_ok": 0,
+        "healthy_failed": 10,
+        "healthy_p50_ms": 0.0,
+        "healthy_p99_ms": 0.0,
+        "recovery_ok": 5
+      },
+      {
+        "server": "rust",
+        "scenario": "slow_body",
+        "slow_clients": 5,
+        "healthy_sent": 10,
+        "healthy_ok": 10,
+        "healthy_failed": 0,
+        "healthy_p50_ms": 2.15,
+        "healthy_p99_ms": 3.771,
+        "recovery_ok": 5
+      },
+      {
+        "server": "rust",
+        "scenario": "slow_body",
+        "slow_clients": 25,
+        "healthy_sent": 10,
+        "healthy_ok": 10,
+        "healthy_failed": 0,
+        "healthy_p50_ms": 0.996,
+        "healthy_p99_ms": 1.671,
+        "recovery_ok": 5
+      },
+      {
+        "server": "rust",
+        "scenario": "slow_body",
+        "slow_clients": 50,
+        "healthy_sent": 10,
+        "healthy_ok": 0,
+        "healthy_failed": 10,
+        "healthy_p50_ms": 0.0,
+        "healthy_p99_ms": 0.0,
+        "recovery_ok": 5
+      }
+    ],
+    "timeouts": [
+      {
+        "scenario": "no_data",
+        "timed_out_at_client": false,
+        "elapsed_s": 5.002,
+        "drips_sent": 0,
+        "response": "",
+        "server": "go"
+      },
+      {
+        "scenario": "slow_body",
+        "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+        "elapsed_s": 6.016,
+        "drips_sent": 5,
+        "response": "",
+        "server": "go"
+      },
+      {
+        "scenario": "no_data",
+        "timed_out_at_client": false,
+        "elapsed_s": 30.002,
+        "drips_sent": 0,
+        "response": "HTTP/1.1 408 Request Timeout\r\nContent-Type: text/plain\r\nContent-Length: 16\r\nConnection: close\r\n\r\nRequest Timeout\n",
+        "server": "rust"
+      },
+      {
+        "scenario": "slow_body",
+        "timed_out_at_client": false,
+        "elapsed_s": 40.034,
+        "drips_sent": 10,
+        "response": "HTTP/1.1 408 Request Timeout\r\nContent-Type: text/plain\r\nContent-Length: 16\r\nConnection: close\r\n\r\nRequest Timeout\n",
+        "server": "rust"
+      }
+    ]
+  },
+  "exp3_summary": [
+    {
+      "server": "go",
+      "concurrency": 1,
+      "n_per_round": 500,
+      "median_rps": 6949.54,
+      "median_avg_ms": 0.137,
+      "median_p50_ms": 0.113,
+      "median_p90_ms": 0.198,
+      "median_p95_ms": 0.238,
+      "median_p99_ms": 0.354,
+      "median_max_ms": 0.682,
+      "total_successful": 1500,
+      "total_failed": 0,
+      "median_rss_mb": 14.77,
+      "median_cpu_sec": 0.04
+    },
+    {
+      "server": "go",
+      "concurrency": 5,
+      "n_per_round": 1500,
+      "median_rps": 17188.55,
+      "median_avg_ms": 0.282,
+      "median_p50_ms": 0.254,
+      "median_p90_ms": 0.4,
+      "median_p95_ms": 0.47,
+      "median_p99_ms": 0.746,
+      "median_max_ms": 1.325,
+      "total_successful": 4500,
+      "total_failed": 0,
+      "median_rss_mb": 15.92,
+      "median_cpu_sec": 0.11
+    },
+    {
+      "server": "go",
+      "concurrency": 10,
+      "n_per_round": 1500,
+      "median_rps": 19784.81,
+      "median_avg_ms": 0.495,
+      "median_p50_ms": 0.432,
+      "median_p90_ms": 0.725,
+      "median_p95_ms": 0.804,
+      "median_p99_ms": 1.164,
+      "median_max_ms": 1.813,
+      "total_successful": 4500,
+      "total_failed": 0,
+      "median_rss_mb": 16.5,
+      "median_cpu_sec": 0.1
+    },
+    {
+      "server": "go",
+      "concurrency": 25,
+      "n_per_round": 1500,
+      "median_rps": 20469.75,
+      "median_avg_ms": 1.201,
+      "median_p50_ms": 1.019,
+      "median_p90_ms": 1.784,
+      "median_p95_ms": 1.901,
+      "median_p99_ms": 2.555,
+      "median_max_ms": 3.055,
+      "total_successful": 4500,
+      "total_failed": 0,
+      "median_rss_mb": 16.81,
+      "median_cpu_sec": 0.1
+    },
+    {
+      "server": "go",
+      "concurrency": 50,
+      "n_per_round": 1500,
+      "median_rps": 20443.91,
+      "median_avg_ms": 2.402,
+      "median_p50_ms": 2.093,
+      "median_p90_ms": 3.632,
+      "median_p95_ms": 4.199,
+      "median_p99_ms": 4.907,
+      "median_max_ms": 5.726,
+      "total_successful": 4500,
+      "total_failed": 0,
+      "median_rss_mb": 16.48,
+      "median_cpu_sec": 0.1
+    },
+    {
+      "server": "go",
+      "concurrency": 75,
+      "n_per_round": 1500,
+      "median_rps": 9954.41,
+      "median_avg_ms": 7.105,
+      "median_p50_ms": 5.555,
+      "median_p90_ms": 12.991,
+      "median_p95_ms": 16.358,
+      "median_p99_ms": 23.359,
+      "median_max_ms": 36.638,
+      "total_successful": 4500,
+      "total_failed": 0,
+      "median_rss_mb": 14.28,
+      "median_cpu_sec": 0.09
+    },
+    {
+      "server": "go",
+      "concurrency": 100,
+      "n_per_round": 1500,
+      "median_rps": 4056.34,
+      "median_avg_ms": 24.169,
+      "median_p50_ms": 19.498,
+      "median_p90_ms": 47.655,
+      "median_p95_ms": 60.42,
+      "median_p99_ms": 90.672,
+      "median_max_ms": 111.039,
+      "total_successful": 4500,
+      "total_failed": 0,
+      "median_rss_mb": 14.69,
+      "median_cpu_sec": 0.1
+    },
+    {
+      "server": "go",
+      "concurrency": 150,
+      "n_per_round": 1500,
+      "median_rps": 19303.69,
+      "median_avg_ms": 7.444,
+      "median_p50_ms": 6.863,
+      "median_p90_ms": 11.571,
+      "median_p95_ms": 11.699,
+      "median_p99_ms": 13.102,
+      "median_max_ms": 14.939,
+      "total_successful": 4473,
+      "total_failed": 27,
+      "median_rss_mb": 14.84,
+      "median_cpu_sec": 0.09
+    },
+    {
+      "server": "rust",
+      "concurrency": 1,
+      "n_per_round": 500,
+      "median_rps": 6789.93,
+      "median_avg_ms": 0.141,
+      "median_p50_ms": 0.11,
+      "median_p90_ms": 0.188,
+      "median_p95_ms": 0.231,
+      "median_p99_ms": 0.45,
+      "median_max_ms": 1.472,
+      "total_successful": 1500,
+      "total_failed": 0,
+      "median_rss_mb": 5.89,
+      "median_cpu_sec": 0.03
+    },
+    {
+      "server": "rust",
+      "concurrency": 5,
+      "n_per_round": 1500,
+      "median_rps": 18212.49,
+      "median_avg_ms": 0.266,
+      "median_p50_ms": 0.244,
+      "median_p90_ms": 0.371,
+      "median_p95_ms": 0.414,
+      "median_p99_ms": 0.65,
+      "median_max_ms": 1.678,
+      "total_successful": 4500,
+      "total_failed": 0,
+      "median_rss_mb": 5.91,
+      "median_cpu_sec": 0.09
+    },
+    {
+      "server": "rust",
+      "concurrency": 10,
+      "n_per_round": 1500,
+      "median_rps": 20051.67,
+      "median_avg_ms": 0.488,
+      "median_p50_ms": 0.417,
+      "median_p90_ms": 0.719,
+      "median_p95_ms": 0.795,
+      "median_p99_ms": 1.189,
+      "median_max_ms": 1.842,
+      "total_successful": 4500,
+      "total_failed": 0,
+      "median_rss_mb": 5.94,
+      "median_cpu_sec": 0.09
+    },
+    {
+      "server": "rust",
+      "concurrency": 25,
+      "n_per_round": 1500,
+      "median_rps": 20166.64,
+      "median_avg_ms": 1.22,
+      "median_p50_ms": 0.984,
+      "median_p90_ms": 1.804,
+      "median_p95_ms": 2.187,
+      "median_p99_ms": 3.467,
+      "median_max_ms": 3.941,
+      "total_successful": 4500,
+      "total_failed": 0,
+      "median_rss_mb": 6.03,
+      "median_cpu_sec": 0.09
+    },
+    {
+      "server": "rust",
+      "concurrency": 50,
+      "n_per_round": 1500,
+      "median_rps": 16955.27,
+      "median_avg_ms": 2.886,
+      "median_p50_ms": 2.128,
+      "median_p90_ms": 4.057,
+      "median_p95_ms": 5.235,
+      "median_p99_ms": 6.344,
+      "median_max_ms": 8.926,
+      "total_successful": 4500,
+      "total_failed": 0,
+      "median_rss_mb": 5.98,
+      "median_cpu_sec": 0.09
+    },
+    {
+      "server": "rust",
+      "concurrency": 75,
+      "n_per_round": 1500,
+      "median_rps": 1772.16,
+      "median_avg_ms": 41.588,
+      "median_p50_ms": 23.78,
+      "median_p90_ms": 80.823,
+      "median_p95_ms": 109.459,
+      "median_p99_ms": 168.931,
+      "median_max_ms": 218.042,
+      "total_successful": 4500,
+      "total_failed": 0,
+      "median_rss_mb": 5.98,
+      "median_cpu_sec": 0.12
+    },
+    {
+      "server": "rust",
+      "concurrency": 100,
+      "n_per_round": 1500,
+      "median_rps": 3711.15,
+      "median_avg_ms": 26.547,
+      "median_p50_ms": 20.518,
+      "median_p90_ms": 41.445,
+      "median_p95_ms": 46.073,
+      "median_p99_ms": 54.676,
+      "median_max_ms": 64.032,
+      "total_successful": 4500,
+      "total_failed": 0,
+      "median_rss_mb": 6.0,
+      "median_cpu_sec": 0.11
+    },
+    {
+      "server": "rust",
+      "concurrency": 150,
+      "n_per_round": 1500,
+      "median_rps": 3526.32,
+      "median_avg_ms": 35.041,
+      "median_p50_ms": 30.629,
+      "median_p90_ms": 71.25,
+      "median_p95_ms": 76.986,
+      "median_p99_ms": 86.198,
+      "median_max_ms": 98.512,
+      "total_successful": 1676,
+      "total_failed": 2824,
+      "median_rss_mb": 6.14,
+      "median_cpu_sec": 0.04
+    }
+  ],
+  "exp4": {
+    "disconnects": [
+      {
+        "server": "go",
+        "scenario": "1_disconnect_no_data",
+        "client_action": "close_immediate",
+        "observed": "clean_close"
+      },
+      {
+        "server": "go",
+        "scenario": "2_disconnect_request_line",
+        "client_action": "sent_7B_close",
+        "observed": "clean_close"
+      },
+      {
+        "server": "go",
+        "scenario": "3_disconnect_headers",
+        "client_action": "partial_headers_close",
+        "observed": "clean_close"
+      },
+      {
+        "server": "go",
+        "scenario": "4_disconnect_body",
+        "client_action": "5_of_50B_close",
+        "observed": "clean_close"
+      },
+      {
+        "server": "go",
+        "scenario": "5_disconnect_reading_response",
+        "client_action": "read_8B_close",
+        "observed": "HTTP/1.1"
+      },
+      {
+        "server": "go",
+        "scenario": "post_disconnect_health",
+        "client_action": "GET /fast",
+        "observed": "status=200 err=None"
+      },
+      {
+        "server": "go",
+        "scenario": "clean_shutdown_after_disconnects",
+        "client_action": "SIGINT",
+        "observed": "duration_s=0.005 rc=0"
+      },
+      {
+        "server": "rust",
+        "scenario": "1_disconnect_no_data",
+        "client_action": "close_immediate",
+        "observed": "clean_close"
+      },
+      {
+        "server": "rust",
+        "scenario": "2_disconnect_request_line",
+        "client_action": "sent_7B_close",
+        "observed": "clean_close"
+      },
+      {
+        "server": "rust",
+        "scenario": "3_disconnect_headers",
+        "client_action": "partial_headers_close",
+        "observed": "clean_close"
+      },
+      {
+        "server": "rust",
+        "scenario": "4_disconnect_body",
+        "client_action": "5_of_50B_close",
+        "observed": "clean_close"
+      },
+      {
+        "server": "rust",
+        "scenario": "5_disconnect_reading_response",
+        "client_action": "read_8B_close",
+        "observed": "HTTP/1.1"
+      },
+      {
+        "server": "rust",
+        "scenario": "post_disconnect_health",
+        "client_action": "GET /fast",
+        "observed": "status=200 err=None"
+      },
+      {
+        "server": "rust",
+        "scenario": "clean_shutdown_after_disconnects",
+        "client_action": "SIGINT",
+        "observed": "duration_s=0.003 rc=0"
+      }
+    ],
+    "shutdown": [
+      {
+        "server": "go",
+        "scenario": "6_sigint_with_active_connections",
+        "active_clients": 5,
+        "shutdown_duration_s": 4.754,
+        "returncode": 0,
+        "restarted_ok": true
+      },
+      {
+        "server": "go",
+        "scenario": "7_sigint_with_queued_connections",
+        "queued_requests": 10,
+        "queued_completed_200": 10,
+        "shutdown_duration_s": 0.307,
+        "returncode": 0
+      },
+      {
+        "server": "rust",
+        "scenario": "6_sigint_with_active_connections",
+        "active_clients": 5,
+        "shutdown_duration_s": 29.755,
+        "returncode": 0,
+        "restarted_ok": true
+      },
+      {
+        "server": "rust",
+        "scenario": "7_sigint_with_queued_connections",
+        "queued_requests": 10,
+        "queued_completed_200": 10,
+        "shutdown_duration_s": 0.312,
+        "returncode": 0
+      }
+    ]
+  },
+  "exp6": [
+    {
+      "server": "go",
+      "workers": 10,
+      "queue": 25,
+      "concurrency": 50,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 21448.1,
+      "p50_ms": 1.943,
+      "p95_ms": 3.511,
+      "p99_ms": 3.719,
+      "rss_mb": 15.61,
+      "cpu_sec": 0.07
+    },
+    {
+      "server": "rust",
+      "workers": 10,
+      "queue": 25,
+      "concurrency": 50,
+      "n": 1000,
+      "successful": 997,
+      "failed": 3,
+      "server_accepted": 1148,
+      "server_rejected": 3,
+      "throughput_rps": 19120.8,
+      "p50_ms": 2.492,
+      "p95_ms": 3.789,
+      "p99_ms": 4.297,
+      "rss_mb": 6.06,
+      "cpu_sec": 0.07
+    },
+    {
+      "server": "go",
+      "workers": 10,
+      "queue": 25,
+      "concurrency": 100,
+      "n": 1000,
+      "successful": 828,
+      "failed": 172,
+      "server_accepted": 979,
+      "server_rejected": 172,
+      "throughput_rps": 8020.79,
+      "p50_ms": 8.749,
+      "p95_ms": 24.059,
+      "p99_ms": 26.617,
+      "rss_mb": 14.81,
+      "cpu_sec": 0.06
+    },
+    {
+      "server": "rust",
+      "workers": 10,
+      "queue": 25,
+      "concurrency": 100,
+      "n": 1000,
+      "successful": 796,
+      "failed": 204,
+      "server_accepted": 947,
+      "server_rejected": 204,
+      "throughput_rps": 596.11,
+      "p50_ms": 25.416,
+      "p95_ms": 336.229,
+      "p99_ms": 386.843,
+      "rss_mb": 5.16,
+      "cpu_sec": 0.07
+    },
+    {
+      "server": "go",
+      "workers": 10,
+      "queue": 50,
+      "concurrency": 50,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 785.53,
+      "p50_ms": 19.381,
+      "p95_ms": 367.268,
+      "p99_ms": 598.046,
+      "rss_mb": 13.31,
+      "cpu_sec": 0.08
+    },
+    {
+      "server": "rust",
+      "workers": 10,
+      "queue": 50,
+      "concurrency": 50,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 2343.23,
+      "p50_ms": 13.167,
+      "p95_ms": 73.299,
+      "p99_ms": 87.791,
+      "rss_mb": 5.42,
+      "cpu_sec": 0.08
+    },
+    {
+      "server": "go",
+      "workers": 10,
+      "queue": 50,
+      "concurrency": 100,
+      "n": 1000,
+      "successful": 808,
+      "failed": 192,
+      "server_accepted": 959,
+      "server_rejected": 192,
+      "throughput_rps": 3328.07,
+      "p50_ms": 9.839,
+      "p95_ms": 115.093,
+      "p99_ms": 131.906,
+      "rss_mb": 15.72,
+      "cpu_sec": 0.06
+    },
+    {
+      "server": "rust",
+      "workers": 10,
+      "queue": 50,
+      "concurrency": 100,
+      "n": 1000,
+      "successful": 897,
+      "failed": 103,
+      "server_accepted": 1048,
+      "server_rejected": 103,
+      "throughput_rps": 4484.91,
+      "p50_ms": 16.447,
+      "p95_ms": 42.788,
+      "p99_ms": 64.45,
+      "rss_mb": 6.06,
+      "cpu_sec": 0.06
+    },
+    {
+      "server": "go",
+      "workers": 10,
+      "queue": 100,
+      "concurrency": 50,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 681.31,
+      "p50_ms": 26.005,
+      "p95_ms": 397.4,
+      "p99_ms": 649.627,
+      "rss_mb": 15.08,
+      "cpu_sec": 0.08
+    },
+    {
+      "server": "rust",
+      "workers": 10,
+      "queue": 100,
+      "concurrency": 50,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 1936.4,
+      "p50_ms": 15.53,
+      "p95_ms": 79.949,
+      "p99_ms": 119.849,
+      "rss_mb": 5.27,
+      "cpu_sec": 0.06
+    },
+    {
+      "server": "go",
+      "workers": 10,
+      "queue": 100,
+      "concurrency": 100,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 5927.55,
+      "p50_ms": 13.147,
+      "p95_ms": 30.13,
+      "p99_ms": 40.336,
+      "rss_mb": 16.72,
+      "cpu_sec": 0.07
+    },
+    {
+      "server": "rust",
+      "workers": 10,
+      "queue": 100,
+      "concurrency": 100,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 1813.33,
+      "p50_ms": 44.17,
+      "p95_ms": 122.875,
+      "p99_ms": 172.796,
+      "rss_mb": 5.19,
+      "cpu_sec": 0.06
+    },
+    {
+      "server": "go",
+      "workers": 25,
+      "queue": 25,
+      "concurrency": 50,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 16833.36,
+      "p50_ms": 2.671,
+      "p95_ms": 4.602,
+      "p99_ms": 6.567,
+      "rss_mb": 16.16,
+      "cpu_sec": 0.09
+    },
+    {
+      "server": "rust",
+      "workers": 25,
+      "queue": 25,
+      "concurrency": 50,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 17744.76,
+      "p50_ms": 2.49,
+      "p95_ms": 4.622,
+      "p99_ms": 5.576,
+      "rss_mb": 6.41,
+      "cpu_sec": 0.08
+    },
+    {
+      "server": "go",
+      "workers": 25,
+      "queue": 25,
+      "concurrency": 100,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 20455.3,
+      "p50_ms": 4.005,
+      "p95_ms": 5.438,
+      "p99_ms": 5.815,
+      "rss_mb": 15.77,
+      "cpu_sec": 0.07
+    },
+    {
+      "server": "rust",
+      "workers": 25,
+      "queue": 25,
+      "concurrency": 100,
+      "n": 1000,
+      "successful": 996,
+      "failed": 4,
+      "server_accepted": 1147,
+      "server_rejected": 4,
+      "throughput_rps": 19897.71,
+      "p50_ms": 4.469,
+      "p95_ms": 6.911,
+      "p99_ms": 6.993,
+      "rss_mb": 6.42,
+      "cpu_sec": 0.06
+    },
+    {
+      "server": "go",
+      "workers": 25,
+      "queue": 50,
+      "concurrency": 50,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 16651.73,
+      "p50_ms": 2.041,
+      "p95_ms": 5.588,
+      "p99_ms": 7.679,
+      "rss_mb": 15.88,
+      "cpu_sec": 0.06
+    },
+    {
+      "server": "rust",
+      "workers": 25,
+      "queue": 50,
+      "concurrency": 50,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 21881.3,
+      "p50_ms": 1.868,
+      "p95_ms": 3.594,
+      "p99_ms": 3.659,
+      "rss_mb": 6.41,
+      "cpu_sec": 0.05
+    },
+    {
+      "server": "go",
+      "workers": 25,
+      "queue": 50,
+      "concurrency": 100,
+      "n": 1000,
+      "successful": 979,
+      "failed": 21,
+      "server_accepted": 1130,
+      "server_rejected": 21,
+      "throughput_rps": 15477.27,
+      "p50_ms": 4.964,
+      "p95_ms": 14.659,
+      "p99_ms": 21.862,
+      "rss_mb": 16.11,
+      "cpu_sec": 0.06
+    },
+    {
+      "server": "rust",
+      "workers": 25,
+      "queue": 50,
+      "concurrency": 100,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 20820.07,
+      "p50_ms": 4.061,
+      "p95_ms": 7.052,
+      "p99_ms": 7.206,
+      "rss_mb": 6.41,
+      "cpu_sec": 0.06
+    },
+    {
+      "server": "go",
+      "workers": 25,
+      "queue": 100,
+      "concurrency": 50,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 20630.47,
+      "p50_ms": 2.027,
+      "p95_ms": 3.658,
+      "p99_ms": 4.559,
+      "rss_mb": 15.33,
+      "cpu_sec": 0.06
+    },
+    {
+      "server": "rust",
+      "workers": 25,
+      "queue": 100,
+      "concurrency": 50,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 21425.61,
+      "p50_ms": 2.019,
+      "p95_ms": 3.449,
+      "p99_ms": 3.513,
+      "rss_mb": 6.38,
+      "cpu_sec": 0.06
+    },
+    {
+      "server": "go",
+      "workers": 25,
+      "queue": 100,
+      "concurrency": 100,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 22139.36,
+      "p50_ms": 3.758,
+      "p95_ms": 7.184,
+      "p99_ms": 7.273,
+      "rss_mb": 16.16,
+      "cpu_sec": 0.06
+    },
+    {
+      "server": "rust",
+      "workers": 25,
+      "queue": 100,
+      "concurrency": 100,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 21291.07,
+      "p50_ms": 3.911,
+      "p95_ms": 7.048,
+      "p99_ms": 7.255,
+      "rss_mb": 6.45,
+      "cpu_sec": 0.06
+    },
+    {
+      "server": "go",
+      "workers": 50,
+      "queue": 25,
+      "concurrency": 50,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 20252.89,
+      "p50_ms": 2.015,
+      "p95_ms": 3.759,
+      "p99_ms": 4.089,
+      "rss_mb": 16.05,
+      "cpu_sec": 0.06
+    },
+    {
+      "server": "rust",
+      "workers": 50,
+      "queue": 25,
+      "concurrency": 50,
+      "n": 1000,
+      "successful": 994,
+      "failed": 6,
+      "server_accepted": 1145,
+      "server_rejected": 6,
+      "throughput_rps": 21216.42,
+      "p50_ms": 1.847,
+      "p95_ms": 3.644,
+      "p99_ms": 3.744,
+      "rss_mb": 6.94,
+      "cpu_sec": 0.06
+    },
+    {
+      "server": "go",
+      "workers": 50,
+      "queue": 25,
+      "concurrency": 100,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 18529.63,
+      "p50_ms": 4.523,
+      "p95_ms": 7.838,
+      "p99_ms": 8.004,
+      "rss_mb": 15.83,
+      "cpu_sec": 0.06
+    },
+    {
+      "server": "rust",
+      "workers": 50,
+      "queue": 25,
+      "concurrency": 100,
+      "n": 1000,
+      "successful": 962,
+      "failed": 38,
+      "server_accepted": 1113,
+      "server_rejected": 38,
+      "throughput_rps": 17761.9,
+      "p50_ms": 4.888,
+      "p95_ms": 7.675,
+      "p99_ms": 8.083,
+      "rss_mb": 7.02,
+      "cpu_sec": 0.06
+    },
+    {
+      "server": "go",
+      "workers": 50,
+      "queue": 50,
+      "concurrency": 50,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 19456.72,
+      "p50_ms": 2.194,
+      "p95_ms": 3.765,
+      "p99_ms": 5.14,
+      "rss_mb": 16.47,
+      "cpu_sec": 0.07
+    },
+    {
+      "server": "rust",
+      "workers": 50,
+      "queue": 50,
+      "concurrency": 50,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 12990.11,
+      "p50_ms": 2.948,
+      "p95_ms": 9.047,
+      "p99_ms": 10.231,
+      "rss_mb": 7.03,
+      "cpu_sec": 0.07
+    },
+    {
+      "server": "go",
+      "workers": 50,
+      "queue": 50,
+      "concurrency": 100,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 19704.19,
+      "p50_ms": 4.164,
+      "p95_ms": 7.773,
+      "p99_ms": 8.577,
+      "rss_mb": 15.52,
+      "cpu_sec": 0.07
+    },
+    {
+      "server": "rust",
+      "workers": 50,
+      "queue": 50,
+      "concurrency": 100,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 19480.6,
+      "p50_ms": 3.889,
+      "p95_ms": 10.057,
+      "p99_ms": 10.849,
+      "rss_mb": 6.98,
+      "cpu_sec": 0.07
+    },
+    {
+      "server": "go",
+      "workers": 50,
+      "queue": 100,
+      "concurrency": 50,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 20604.29,
+      "p50_ms": 2.032,
+      "p95_ms": 3.974,
+      "p99_ms": 4.445,
+      "rss_mb": 15.48,
+      "cpu_sec": 0.06
+    },
+    {
+      "server": "rust",
+      "workers": 50,
+      "queue": 100,
+      "concurrency": 50,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 17836.15,
+      "p50_ms": 1.84,
+      "p95_ms": 2.713,
+      "p99_ms": 19.963,
+      "rss_mb": 6.97,
+      "cpu_sec": 0.06
+    },
+    {
+      "server": "go",
+      "workers": 50,
+      "queue": 100,
+      "concurrency": 100,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 19844.21,
+      "p50_ms": 4.01,
+      "p95_ms": 10.499,
+      "p99_ms": 18.345,
+      "rss_mb": 15.69,
+      "cpu_sec": 0.07
+    },
+    {
+      "server": "rust",
+      "workers": 50,
+      "queue": 100,
+      "concurrency": 100,
+      "n": 1000,
+      "successful": 1000,
+      "failed": 0,
+      "server_accepted": 1151,
+      "server_rejected": 0,
+      "throughput_rps": 18845.08,
+      "p50_ms": 4.469,
+      "p95_ms": 7.562,
+      "p99_ms": 7.648,
+      "rss_mb": 6.97,
+      "cpu_sec": 0.05
+    }
+  ]
+}

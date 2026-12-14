@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="774" height="224" viewBox="0 0 774 224" style="background:#ffffff;font-family:-apple-system,BlinkMacSystemFont,Helvetica Neue,Arial,sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="772" height="222" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="18" y="26" fill="#0f172a" font-size="14" font-weight="700">Figure 11.1: Go M:N Runtime Scheduler (G–M–P Model) and kqueue Netpoller</text>
+  <line x1="18" y1="35" x2="756" y2="35" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="24" y="54" width="220" height="68" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="134.0" y="72" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="700">50 Worker Goroutines (G)</text>
+  <text x="134.0" y="88" text-anchor="middle" fill="#475569" font-size="10">Lightweight user-space tasks</text>
+  <text x="134.0" y="102" text-anchor="middle" fill="#475569" font-size="10">(~2 KB stack, dynamic growth)</text>
+  <text x="134.0" y="116" text-anchor="middle" fill="#475569" font-size="10">Wait on jobs channel / net.Conn</text>
+  <rect x="280" y="54" width="210" height="68" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="385.0" y="72" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="700">Logical Processors (P)</text>
+  <text x="385.0" y="88" text-anchor="middle" fill="#475569" font-size="10">GOMAXPROCS = 8 on M2</text>
+  <text x="385.0" y="102" text-anchor="middle" fill="#475569" font-size="10">Local Run Queues (LRQ)</text>
+  <text x="385.0" y="116" text-anchor="middle" fill="#475569" font-size="10">Work stealing when idle</text>
+  <rect x="525" y="54" width="225" height="68" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="637.5" y="72" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="700">OS Threads (M)</text>
+  <text x="637.5" y="88" text-anchor="middle" fill="#475569" font-size="10">Managed by Go runtime</text>
+  <text x="637.5" y="102" text-anchor="middle" fill="#475569" font-size="10">Can exceed GOMAXPROCS</text>
+  <text x="637.5" y="116" text-anchor="middle" fill="#475569" font-size="10">(blocking syscalls, sysmon, GC)</text>
+  <rect x="150" y="152" width="470" height="54" rx="6" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="385.0" y="170" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="700">Go Runtime Netpoller (macOS kqueue)</text>
+  <text x="385.0" y="186" text-anchor="middle" fill="#475569" font-size="10">Non-blocking sockets: when conn.Read() would block, G parks off M;</text>
+  <text x="385.0" y="200" text-anchor="middle" fill="#475569" font-size="10">kqueue wakes G and places it back onto a P's run queue when bytes arrive.</text>
+  <line x1="244" y1="88" x2="280" y2="88" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="262.0" y="82.0" text-anchor="middle" fill="#0f172a" font-size="10" font-weight="600">scheduled</text>
+  <line x1="490" y1="88" x2="525" y2="88" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="507.5" y="82.0" text-anchor="middle" fill="#0f172a" font-size="10" font-weight="600">runs on</text>
+  <line x1="134" y1="122" x2="230" y2="152" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="182.0" y="131.0" text-anchor="middle" fill="#7c3aed" font-size="10" font-weight="600">park on I/O</text>
+  <line x1="540" y1="152" x2="420" y2="122" stroke="#16a34a" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="480.0" y="131.0" text-anchor="middle" fill="#16a34a" font-size="10" font-weight="600">ready -&gt; LRQ</text>
+
+</svg>

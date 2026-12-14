@@ -1,0 +1,24 @@
+{
+  "label": "rust-warmup",
+  "addr": "127.0.0.1:8082",
+  "method": "GET",
+  "path": "/fast",
+  "total": 300,
+  "concurrency": 10,
+  "successful": 300,
+  "failed": 0,
+  "status_counts": {
+    "200": 300
+  },
+  "error_counts": {},
+  "duration_sec": 0.018571125,
+  "throughput_rps": 16154.110211416917,
+  "min_ms": 0.248,
+  "avg_ms": 0.602,
+  "stddev_ms": 0.12,
+  "p50_ms": 0.629,
+  "p90_ms": 0.71,
+  "p95_ms": 0.729,
+  "p99_ms": 0.906,
+  "max_ms": 1.025
+}

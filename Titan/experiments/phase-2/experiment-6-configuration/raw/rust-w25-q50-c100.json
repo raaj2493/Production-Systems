@@ -1,0 +1,24 @@
+{
+  "label": "rust-w25-q50-c100",
+  "addr": "127.0.0.1:8082",
+  "method": "GET",
+  "path": "/fast",
+  "total": 1000,
+  "concurrency": 100,
+  "successful": 1000,
+  "failed": 0,
+  "status_counts": {
+    "200": 1000
+  },
+  "error_counts": {},
+  "duration_sec": 0.048030583,
+  "throughput_rps": 20820.06791381233,
+  "min_ms": 2.15,
+  "avg_ms": 4.605,
+  "stddev_ms": 1.23,
+  "p50_ms": 4.061,
+  "p90_ms": 6.66,
+  "p95_ms": 7.052,
+  "p99_ms": 7.206,
+  "max_ms": 7.418
+}

@@ -1,0 +1,118 @@
+Titan server listening on :8081
+Workers: 50 | Queue: 100
+pprof listening on localhost:6060
+Request error: EOF
+
+Shutdown signal received...
+Waiting for workers to finish...
+Request error: EOF
+Request error: EOF
+GET /fast
+Request error: EOF
+GET /fast
+Request error: EOF
+GET /fast
+GET /fast
+Request error: EOF
+Request error: EOF
+GET /fast
+Request error: EOF
+Worker 38 stopped
+GET /fast
+Request error: EOF
+Worker 47 stopped
+Request error: EOF
+Worker 19 stopped
+Request error: EOF
+Request error: EOF
+Request error: EOF
+Worker 23 stopped
+Request error: EOF
+Request error: EOF
+Request error: EOF
+Worker 45 stopped
+GET /fast
+Worker 18 stopped
+GET /fast
+Request error: EOF
+Request error: EOF
+Request error: EOF
+Worker 40 stopped
+Request error: EOF
+Worker 9 stopped
+Request error: EOF
+Request error: EOF
+Worker 44 stopped
+GET /fast
+Request error: EOF
+Worker 21 stopped
+Request error: EOF
+Worker 34 stopped
+Request error: EOF
+Worker 36 stopped
+Request error: EOF
+Request error: EOF
+Request error: EOF
+Request error: EOF
+Request error: EOF
+Request error: EOF
+Request error: EOF
+Worker 6 stopped
+Request error: EOF
+Request error: EOF
+Request error: EOF
+Request error: EOF
+Request error: EOF
+Request error: EOF
+Request error: EOF
+Request error: EOF
+Request error: EOF
+Worker 14 stopped
+Request error: EOF
+Request error: EOF
+Worker 17 stopped
+Worker 25 stopped
+Request error: EOF
+Worker 2 stopped
+Worker 1 stopped
+Request error: EOF
+Request error: EOF
+Worker 43 stopped
+Worker 20 stopped
+Worker 41 stopped
+Request error: EOF
+Worker 49 stopped
+Request error: EOF
+GET /fast
+Worker 27 stopped
+Request error: EOF
+Request error: EOF
+Worker 37 stopped
+Worker 32 stopped
+Worker 33 stopped
+Worker 31 stopped
+Worker 30 stopped
+Worker 11 stopped
+Worker 24 stopped
+Worker 13 stopped
+Worker 12 stopped
+Worker 8 stopped
+Worker 7 stopped
+Worker 42 stopped
+Worker 4 stopped
+Worker 3 stopped
+Worker 5 stopped
+Worker 15 stopped
+Worker 29 stopped
+Worker 10 stopped
+Worker 16 stopped
+Worker 46 stopped
+Worker 0 stopped
+Worker 22 stopped
+Worker 39 stopped
+Worker 48 stopped
+Worker 26 stopped
+Worker 28 stopped
+Request error: EOF
+Worker 35 stopped
+All workers stopped. Titan server shut down cleanly.

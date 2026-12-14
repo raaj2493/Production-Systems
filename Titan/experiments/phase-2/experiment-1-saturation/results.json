@@ -1,0 +1,894 @@
+{
+  "go": [
+    {
+      "attempted": 25,
+      "tcp_handshakes": 25,
+      "tcp_failures": 0,
+      "connect_avg_ms": 8.056,
+      "connect_max_ms": 9.372,
+      "held_immediate_503_or_closed": 0,
+      "held_still_open": 25,
+      "probe_200": 5,
+      "probe_503": 0,
+      "probe_other_or_err": 0,
+      "recovery_200": 5,
+      "probes": [
+        {
+          "status_code": 200,
+          "elapsed_ms": 1.125,
+          "error": null,
+          "body": "Fast response!"
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.987,
+          "error": null,
+          "body": "Fast response!"
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.828,
+          "error": null,
+          "body": "Fast response!"
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.668,
+          "error": null,
+          "body": "Fast response!"
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.466,
+          "error": null,
+          "body": "Fast response!"
+        }
+      ],
+      "recovery": [
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.486,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.269,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.235,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.21,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.245,
+          "error": null
+        }
+      ],
+      "connect_errors_sample": [],
+      "server": "go"
+    },
+    {
+      "attempted": 50,
+      "tcp_handshakes": 50,
+      "tcp_failures": 0,
+      "connect_avg_ms": 0.727,
+      "connect_max_ms": 1.709,
+      "held_immediate_503_or_closed": 0,
+      "held_still_open": 50,
+      "probe_200": 0,
+      "probe_503": 0,
+      "probe_other_or_err": 5,
+      "recovery_200": 5,
+      "probes": [
+        {
+          "status_code": null,
+          "elapsed_ms": 3503.263,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3503.331,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3502.595,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3502.595,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3502.439,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        }
+      ],
+      "recovery": [
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.61,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.249,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.218,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.236,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.187,
+          "error": null
+        }
+      ],
+      "connect_errors_sample": [],
+      "server": "go"
+    },
+    {
+      "attempted": 100,
+      "tcp_handshakes": 100,
+      "tcp_failures": 0,
+      "connect_avg_ms": 1.227,
+      "connect_max_ms": 3.499,
+      "held_immediate_503_or_closed": 0,
+      "held_still_open": 100,
+      "probe_200": 0,
+      "probe_503": 0,
+      "probe_other_or_err": 5,
+      "recovery_200": 5,
+      "probes": [
+        {
+          "status_code": null,
+          "elapsed_ms": 3502.006,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3501.519,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3501.816,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3501.635,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3501.109,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        }
+      ],
+      "recovery": [
+        {
+          "status_code": 200,
+          "elapsed_ms": 1.071,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.357,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.292,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.206,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.924,
+          "error": null
+        }
+      ],
+      "connect_errors_sample": [],
+      "server": "go"
+    },
+    {
+      "attempted": 125,
+      "tcp_handshakes": 125,
+      "tcp_failures": 0,
+      "connect_avg_ms": 2.007,
+      "connect_max_ms": 12.329,
+      "held_immediate_503_or_closed": 0,
+      "held_still_open": 125,
+      "probe_200": 0,
+      "probe_503": 0,
+      "probe_other_or_err": 5,
+      "recovery_200": 5,
+      "probes": [
+        {
+          "status_code": null,
+          "elapsed_ms": 3504.03,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3532.951,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3535.975,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3535.23,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3534.994,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        }
+      ],
+      "recovery": [
+        {
+          "status_code": 200,
+          "elapsed_ms": 19.224,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 3.797,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.864,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.709,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.723,
+          "error": null
+        }
+      ],
+      "connect_errors_sample": [],
+      "server": "go"
+    },
+    {
+      "attempted": 150,
+      "tcp_handshakes": 150,
+      "tcp_failures": 0,
+      "connect_avg_ms": 2.418,
+      "connect_max_ms": 12.922,
+      "held_immediate_503_or_closed": 0,
+      "held_still_open": 150,
+      "probe_200": 0,
+      "probe_503": 0,
+      "probe_other_or_err": 5,
+      "recovery_200": 5,
+      "probes": [
+        {
+          "status_code": null,
+          "elapsed_ms": 1.115,
+          "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 0.862,
+          "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 0.785,
+          "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 0.687,
+          "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 0.574,
+          "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+          "body": ""
+        }
+      ],
+      "recovery": [
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.879,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.474,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.347,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.24,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.24,
+          "error": null
+        }
+      ],
+      "connect_errors_sample": [],
+      "server": "go"
+    },
+    {
+      "attempted": 160,
+      "tcp_handshakes": 160,
+      "tcp_failures": 0,
+      "connect_avg_ms": 1.471,
+      "connect_max_ms": 4.35,
+      "held_immediate_503_or_closed": 10,
+      "held_still_open": 150,
+      "probe_200": 0,
+      "probe_503": 0,
+      "probe_other_or_err": 5,
+      "recovery_200": 5,
+      "probes": [
+        {
+          "status_code": null,
+          "elapsed_ms": 1.133,
+          "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 0.862,
+          "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 0.899,
+          "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 0.863,
+          "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 0.799,
+          "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+          "body": ""
+        }
+      ],
+      "recovery": [
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.513,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.243,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.223,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.223,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.168,
+          "error": null
+        }
+      ],
+      "connect_errors_sample": [],
+      "server": "go"
+    }
+  ],
+  "rust": [
+    {
+      "attempted": 25,
+      "tcp_handshakes": 25,
+      "tcp_failures": 0,
+      "connect_avg_ms": 0.702,
+      "connect_max_ms": 1.632,
+      "held_immediate_503_or_closed": 0,
+      "held_still_open": 25,
+      "probe_200": 5,
+      "probe_503": 0,
+      "probe_other_or_err": 0,
+      "recovery_200": 5,
+      "probes": [
+        {
+          "status_code": 200,
+          "elapsed_ms": 1.938,
+          "error": null,
+          "body": "Fast response"
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.902,
+          "error": null,
+          "body": "Fast response"
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.806,
+          "error": null,
+          "body": "Fast response"
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.576,
+          "error": null,
+          "body": "Fast response"
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.549,
+          "error": null,
+          "body": "Fast response"
+        }
+      ],
+      "recovery": [
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.621,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.201,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.374,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.263,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.233,
+          "error": null
+        }
+      ],
+      "connect_errors_sample": [],
+      "server": "rust"
+    },
+    {
+      "attempted": 50,
+      "tcp_handshakes": 50,
+      "tcp_failures": 0,
+      "connect_avg_ms": 0.852,
+      "connect_max_ms": 2.029,
+      "held_immediate_503_or_closed": 0,
+      "held_still_open": 50,
+      "probe_200": 0,
+      "probe_503": 0,
+      "probe_other_or_err": 5,
+      "recovery_200": 5,
+      "probes": [
+        {
+          "status_code": null,
+          "elapsed_ms": 3501.479,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3501.833,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3501.284,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3501.39,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3500.86,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        }
+      ],
+      "recovery": [
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.657,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.689,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.346,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.273,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.22,
+          "error": null
+        }
+      ],
+      "connect_errors_sample": [],
+      "server": "rust"
+    },
+    {
+      "attempted": 100,
+      "tcp_handshakes": 100,
+      "tcp_failures": 0,
+      "connect_avg_ms": 4.403,
+      "connect_max_ms": 27.396,
+      "held_immediate_503_or_closed": 0,
+      "held_still_open": 100,
+      "probe_200": 0,
+      "probe_503": 0,
+      "probe_other_or_err": 5,
+      "recovery_200": 5,
+      "probes": [
+        {
+          "status_code": null,
+          "elapsed_ms": 3508.9,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3502.341,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3501.782,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3501.851,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3501.816,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        }
+      ],
+      "recovery": [
+        {
+          "status_code": 200,
+          "elapsed_ms": 1.251,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.459,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.365,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.289,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.349,
+          "error": null
+        }
+      ],
+      "connect_errors_sample": [],
+      "server": "rust"
+    },
+    {
+      "attempted": 125,
+      "tcp_handshakes": 125,
+      "tcp_failures": 0,
+      "connect_avg_ms": 1.174,
+      "connect_max_ms": 4.681,
+      "held_immediate_503_or_closed": 0,
+      "held_still_open": 125,
+      "probe_200": 0,
+      "probe_503": 0,
+      "probe_other_or_err": 5,
+      "recovery_200": 5,
+      "probes": [
+        {
+          "status_code": null,
+          "elapsed_ms": 3504.04,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3501.635,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3505.488,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3501.773,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 3501.347,
+          "error": "TimeoutError: timed out",
+          "body": ""
+        }
+      ],
+      "recovery": [
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.816,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.287,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.3,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.292,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.291,
+          "error": null
+        }
+      ],
+      "connect_errors_sample": [],
+      "server": "rust"
+    },
+    {
+      "attempted": 150,
+      "tcp_handshakes": 150,
+      "tcp_failures": 0,
+      "connect_avg_ms": 1.637,
+      "connect_max_ms": 6.223,
+      "held_immediate_503_or_closed": 0,
+      "held_still_open": 150,
+      "probe_200": 0,
+      "probe_503": 0,
+      "probe_other_or_err": 5,
+      "recovery_200": 5,
+      "probes": [
+        {
+          "status_code": null,
+          "elapsed_ms": 1.306,
+          "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 1.133,
+          "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 0.771,
+          "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 0.95,
+          "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 0.788,
+          "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+          "body": ""
+        }
+      ],
+      "recovery": [
+        {
+          "status_code": 200,
+          "elapsed_ms": 1.067,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.275,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.218,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.205,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.197,
+          "error": null
+        }
+      ],
+      "connect_errors_sample": [],
+      "server": "rust"
+    },
+    {
+      "attempted": 160,
+      "tcp_handshakes": 160,
+      "tcp_failures": 0,
+      "connect_avg_ms": 1.35,
+      "connect_max_ms": 3.847,
+      "held_immediate_503_or_closed": 10,
+      "held_still_open": 150,
+      "probe_200": 0,
+      "probe_503": 1,
+      "probe_other_or_err": 4,
+      "recovery_200": 5,
+      "probes": [
+        {
+          "status_code": null,
+          "elapsed_ms": 1.37,
+          "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 1.06,
+          "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+          "body": ""
+        },
+        {
+          "status_code": 503,
+          "elapsed_ms": 0.774,
+          "error": null,
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 1.039,
+          "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+          "body": ""
+        },
+        {
+          "status_code": null,
+          "elapsed_ms": 0.866,
+          "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+          "body": ""
+        }
+      ],
+      "recovery": [
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.822,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 2.671,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.511,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.394,
+          "error": null
+        },
+        {
+          "status_code": 200,
+          "elapsed_ms": 0.337,
+          "error": null
+        }
+      ],
+      "connect_errors_sample": [],
+      "server": "rust"
+    }
+  ]
+}

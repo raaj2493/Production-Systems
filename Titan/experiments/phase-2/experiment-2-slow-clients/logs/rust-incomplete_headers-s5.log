@@ -1,0 +1,100 @@
+Rust HTTP server listening on 127.0.0.1:8082
+Workers: 50
+Queue capacity: 100
+Accepted connection: 127.0.0.1:64066
+HTTP parsing error: unexpected EOF while reading line
+Accepted connection: 127.0.0.1:64067
+Accepted connection: 127.0.0.1:64068
+Accepted connection: 127.0.0.1:64069
+Accepted connection: 127.0.0.1:64070
+Accepted connection: 127.0.0.1:64071
+Accepted connection: 127.0.0.1:64076
+Accepted connection: 127.0.0.1:64075
+Accepted connection: 127.0.0.1:64077
+Accepted connection: 127.0.0.1:64078
+Accepted connection: 127.0.0.1:64079
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:64080
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:64081
+Request: GET /fast HTTP/1.1
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:64082
+Accepted connection: 127.0.0.1:64083
+Request: GET /fast HTTP/1.1
+Request: GET /fast HTTP/1.1
+Request: GET /fast HTTP/1.1
+Request: GET /fast HTTP/1.1
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:64084
+Request: GET /fast HTTP/1.1
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+Accepted connection: 127.0.0.1:64090
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:64091
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:64092
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:64093
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:64094
+Request: GET /fast HTTP/1.1
+
+Shutdown signal received.
+Stopping accept loop.
+Waiting for workers to finish.
+Worker 21 stopped.
+Worker 22 stopped.
+Worker 23 stopped.
+Worker 24 stopped.
+Worker 26 stopped.
+Worker 28 stopped.
+Worker 25 stopped.
+Worker 27 stopped.
+Worker 29 stopped.
+Worker 31 stopped.
+Worker 30 stopped.
+Worker 32 stopped.
+Worker 33 stopped.
+Worker 34 stopped.
+Worker 37 stopped.
+Worker 38 stopped.
+Worker 35 stopped.
+Worker 39 stopped.
+Worker 36 stopped.
+Worker 42 stopped.
+Worker 40 stopped.
+Worker 44 stopped.
+Worker 41 stopped.
+Worker 47 stopped.
+Worker 45 stopped.
+Worker 46 stopped.
+Worker 49 stopped.
+Worker 13 stopped.
+Worker 6 stopped.
+Worker 10 stopped.
+Worker 1 stopped.
+Worker 48 stopped.
+Worker 14 stopped.
+Worker 7 stopped.
+Worker 8 stopped.
+Worker 12 stopped.
+Worker 9 stopped.
+Worker 43 stopped.
+Worker 15 stopped.
+Worker 16 stopped.
+Worker 3 stopped.
+Worker 11 stopped.
+Worker 0 stopped.
+Worker 20 stopped.
+Worker 4 stopped.
+Worker 2 stopped.
+Worker 17 stopped.
+Worker 18 stopped.
+Worker 5 stopped.
+Worker 19 stopped.
+Server shutdown complete.

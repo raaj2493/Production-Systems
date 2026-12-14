@@ -1,0 +1,25 @@
+========== TITAN TCP BENCHMARK ==========
+Label:          rust
+Address:        127.0.0.1:8082
+Payload:        128 bytes
+Concurrency:    25
+Timeout:        10s
+Client:         go1.25.5 darwin/arm64 GOMAXPROCS=8
+-----------------------------------------
+Total:          10000
+Successful:     10000
+Failed:         0
+Duration:       4.853 s
+Throughput:     2060.52 req/s
+-----------------------------------------
+Latency (ms, successful requests)
+min:            0.565
+avg:            12.101
+stddev:         2.446
+p50:            12.731
+p90:            13.357
+p95:            13.715
+p99:            15.077
+p99.9:          25.333
+max:            25.890
+=========================================

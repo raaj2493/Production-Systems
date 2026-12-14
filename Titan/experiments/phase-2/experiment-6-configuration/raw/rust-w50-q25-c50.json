@@ -1,0 +1,27 @@
+{
+  "label": "rust-w50-q25-c50",
+  "addr": "127.0.0.1:8082",
+  "method": "GET",
+  "path": "/fast",
+  "total": 1000,
+  "concurrency": 50,
+  "successful": 994,
+  "failed": 6,
+  "status_counts": {
+    "200": 994,
+    "503": 6
+  },
+  "error_counts": {
+    "http_503": 6
+  },
+  "duration_sec": 0.0468505,
+  "throughput_rps": 21216.422450133934,
+  "min_ms": 1.072,
+  "avg_ms": 2.298,
+  "stddev_ms": 0.801,
+  "p50_ms": 1.847,
+  "p90_ms": 3.585,
+  "p95_ms": 3.644,
+  "p99_ms": 3.744,
+  "max_ms": 4.084
+}

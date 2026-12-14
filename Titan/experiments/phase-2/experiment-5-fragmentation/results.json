@@ -1,0 +1,242 @@
+[
+  {
+    "server": "go",
+    "scenario": "01_single_write",
+    "status_code": 200,
+    "status_line": "HTTP/1.1 200 OK",
+    "body": "Fast response!",
+    "raw_len": 114,
+    "elapsed_ms": 5.58,
+    "error": null
+  },
+  {
+    "server": "go",
+    "scenario": "02_split_request_line",
+    "status_code": 200,
+    "status_line": "HTTP/1.1 200 OK",
+    "body": "Fast response!",
+    "raw_len": 114,
+    "elapsed_ms": 46.96,
+    "error": null
+  },
+  {
+    "server": "go",
+    "scenario": "03_split_header_name",
+    "status_code": 200,
+    "status_line": "HTTP/1.1 200 OK",
+    "body": "Hello from Titan!",
+    "raw_len": 117,
+    "elapsed_ms": 25.33,
+    "error": null
+  },
+  {
+    "server": "go",
+    "scenario": "04_split_header_value",
+    "status_code": 200,
+    "status_line": "HTTP/1.1 200 OK",
+    "body": "Hello from Titan!",
+    "raw_len": 117,
+    "elapsed_ms": 12.94,
+    "error": null
+  },
+  {
+    "server": "go",
+    "scenario": "05_split_crlf",
+    "status_code": 200,
+    "status_line": "HTTP/1.1 200 OK",
+    "body": "Fast response!",
+    "raw_len": 114,
+    "elapsed_ms": 38.09,
+    "error": null
+  },
+  {
+    "server": "go",
+    "scenario": "06_chunked_body_post_data",
+    "status_code": 404,
+    "status_line": "HTTP/1.1 404 Not Found",
+    "body": "Route not found",
+    "raw_len": 122,
+    "elapsed_ms": 35.41,
+    "error": null
+  },
+  {
+    "server": "go",
+    "scenario": "07_incomplete_request_eof",
+    "status_code": 400,
+    "status_line": "HTTP/1.1 400 Bad Request",
+    "body": "Invalid request",
+    "raw_len": 124,
+    "elapsed_ms": 0.32,
+    "error": null
+  },
+  {
+    "server": "go",
+    "scenario": "08_malformed_request_line",
+    "status_code": 400,
+    "status_line": "HTTP/1.1 400 Bad Request",
+    "body": "Invalid request",
+    "raw_len": 124,
+    "elapsed_ms": 0.26,
+    "error": null
+  },
+  {
+    "server": "go",
+    "scenario": "09_oversized_request_line",
+    "status_code": null,
+    "status_line": "",
+    "body": "",
+    "raw_len": 0,
+    "elapsed_ms": 0.33,
+    "error": "ConnectionResetError: [Errno 54] Connection reset by peer"
+  },
+  {
+    "server": "go",
+    "scenario": "10_oversized_headers",
+    "status_code": 400,
+    "status_line": "HTTP/1.1 400 Bad Request",
+    "body": "Invalid request",
+    "raw_len": 124,
+    "elapsed_ms": 0.22,
+    "error": null
+  },
+  {
+    "server": "go",
+    "scenario": "11_oversized_body_cl",
+    "status_code": 400,
+    "status_line": "HTTP/1.1 400 Bad Request",
+    "body": "Invalid request",
+    "raw_len": 124,
+    "elapsed_ms": 0.17,
+    "error": null
+  },
+  {
+    "server": "go",
+    "scenario": "12_two_requests_one_conn",
+    "status_code": 200,
+    "status_line": "HTTP/1.1 200 OK",
+    "body": "Fast response!",
+    "raw_len": 114,
+    "elapsed_ms": 0.25,
+    "error": null
+  },
+  {
+    "server": "rust",
+    "scenario": "01_single_write",
+    "status_code": 200,
+    "status_line": "HTTP/1.1 200 OK",
+    "body": "Fast response",
+    "raw_len": 98,
+    "elapsed_ms": 0.36,
+    "error": null
+  },
+  {
+    "server": "rust",
+    "scenario": "02_split_request_line",
+    "status_code": 200,
+    "status_line": "HTTP/1.1 200 OK",
+    "body": "Fast response",
+    "raw_len": 98,
+    "elapsed_ms": 48.99,
+    "error": null
+  },
+  {
+    "server": "rust",
+    "scenario": "03_split_header_name",
+    "status_code": 200,
+    "status_line": "HTTP/1.1 200 OK",
+    "body": "Hello from Rust HTTP server!",
+    "raw_len": 113,
+    "elapsed_ms": 25.52,
+    "error": null
+  },
+  {
+    "server": "rust",
+    "scenario": "04_split_header_value",
+    "status_code": 200,
+    "status_line": "HTTP/1.1 200 OK",
+    "body": "Hello from Rust HTTP server!",
+    "raw_len": 113,
+    "elapsed_ms": 12.94,
+    "error": null
+  },
+  {
+    "server": "rust",
+    "scenario": "05_split_crlf",
+    "status_code": 200,
+    "status_line": "HTTP/1.1 200 OK",
+    "body": "Fast response",
+    "raw_len": 98,
+    "elapsed_ms": 33.86,
+    "error": null
+  },
+  {
+    "server": "rust",
+    "scenario": "06_chunked_body_post_data",
+    "status_code": 200,
+    "status_line": "HTTP/1.1 200 OK",
+    "body": "Received: Hello Titan",
+    "raw_len": 106,
+    "elapsed_ms": 33.4,
+    "error": null
+  },
+  {
+    "server": "rust",
+    "scenario": "07_incomplete_request_eof",
+    "status_code": 400,
+    "status_line": "HTTP/1.1 400 Bad Request",
+    "body": "Incomplete Request",
+    "raw_len": 112,
+    "elapsed_ms": 0.36,
+    "error": null
+  },
+  {
+    "server": "rust",
+    "scenario": "08_malformed_request_line",
+    "status_code": 400,
+    "status_line": "HTTP/1.1 400 Bad Request",
+    "body": "Bad Request",
+    "raw_len": 105,
+    "elapsed_ms": 0.24,
+    "error": null
+  },
+  {
+    "server": "rust",
+    "scenario": "09_oversized_request_line",
+    "status_code": 400,
+    "status_line": "HTTP/1.1 400 Bad Request",
+    "body": "Bad Request",
+    "raw_len": 105,
+    "elapsed_ms": 0.17,
+    "error": null
+  },
+  {
+    "server": "rust",
+    "scenario": "10_oversized_headers",
+    "status_code": 400,
+    "status_line": "HTTP/1.1 400 Bad Request",
+    "body": "Bad Request",
+    "raw_len": 105,
+    "elapsed_ms": 0.19,
+    "error": null
+  },
+  {
+    "server": "rust",
+    "scenario": "11_oversized_body_cl",
+    "status_code": 400,
+    "status_line": "HTTP/1.1 400 Bad Request",
+    "body": "Bad Request",
+    "raw_len": 105,
+    "elapsed_ms": 0.2,
+    "error": null
+  },
+  {
+    "server": "rust",
+    "scenario": "12_two_requests_one_conn",
+    "status_code": 200,
+    "status_line": "HTTP/1.1 200 OK",
+    "body": "Fast response",
+    "raw_len": 98,
+    "elapsed_ms": 0.24,
+    "error": null
+  }
+]

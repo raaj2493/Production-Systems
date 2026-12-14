@@ -1,0 +1,24 @@
+{
+  "label": "warm",
+  "addr": "127.0.0.1:8081",
+  "method": "GET",
+  "path": "/fast",
+  "total": 150,
+  "concurrency": 10,
+  "successful": 150,
+  "failed": 0,
+  "status_counts": {
+    "200": 150
+  },
+  "error_counts": {},
+  "duration_sec": 0.013991042,
+  "throughput_rps": 10721.145715951678,
+  "min_ms": 0.348,
+  "avg_ms": 0.892,
+  "stddev_ms": 0.294,
+  "p50_ms": 0.797,
+  "p90_ms": 1.276,
+  "p95_ms": 1.452,
+  "p99_ms": 1.865,
+  "max_ms": 1.996
+}

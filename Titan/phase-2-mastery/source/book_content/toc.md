@@ -1,0 +1,56 @@
+# TITAN — Phase 2: High-Performance Servers
+*From Computer Networking Fundamentals to Concurrent Server Engineering in Go and Rust*
+
+## Master Table of Contents
+
+- **Front Matter**: Title Page, Preface, Source-of-Truth Methodology, System Environment, Table of Contents, Figure Index, Graph Index, Code Index.
+- **Part I — Computer Networking Fundamentals from Zero**
+  - Chapter 1: How Computers Communicate
+  - Chapter 2: Networking Layers and Encapsulation
+  - Chapter 3: TCP Fundamentals
+  - Chapter 4: TCP Is a Byte Stream
+- **Part II — Socket Programming and Operating System Internals**
+  - Chapter 5: What Is a Socket?
+  - Chapter 6: What Happens Inside the OS? (macOS / Apple Silicon & kqueue)
+- **Part III — HTTP from Fundamentals to Implementation**
+  - Chapter 7: HTTP Protocol Fundamentals
+  - Chapter 8: HTTP Message Framing
+  - Chapter 9: HTTP Parsing from Scratch (Go vs Rust Function-by-Function)
+- **Part IV — Complete Go Server Codebase Dissection**
+  - Chapter 10: Go Server Architecture
+  - Chapter 11: Go Runtime and Goroutines (G-M-P Scheduler & Netpoller)
+  - Chapter 12: Go Channels and Worker Pools
+  - Chapter 13: Go Deadlines and Error Handling
+  - Chapter 14: Go Graceful Shutdown
+- **Part V — Complete Rust Server Codebase Dissection**
+  - Chapter 15: Rust TCP/HTTP Server Architecture
+  - Chapter 16: Rust Ownership and Concurrency Foundations (`Send`, `Sync`, `Arc`, `Mutex`, `AtomicBool`)
+  - Chapter 17: Rust Threads and Worker Pool (`Arc<Mutex<Receiver<TcpStream>>>`)
+  - Chapter 18: Rust Socket Handling and Buffered I/O (`try_clone`, `BufReader`)
+  - Chapter 19: Rust Atomic Shutdown and Worker Lifecycle
+- **Part VI — Concurrency and Go vs Rust Comparison**
+  - Chapter 20: Concurrency Fundamentals
+  - Chapter 21: Producer-Consumer Architecture (9-Step Queue Lifecycle)
+  - Chapter 22: Go vs Rust Architecture Comparison
+- **Part VII — Reliability, Overload and Failure Engineering**
+  - Chapter 23: Resource Management (Workers vs Queue vs Kernel Backlog)
+  - Chapter 24: Timeouts and Slow Clients (Absolute Deadlines vs Per-I/O Idle Timeouts)
+  - Chapter 25: Backpressure and Overload Protection
+  - Chapter 26: Connection Lifecycle and Disconnect Handling
+  - Chapter 27: Graceful Shutdown Comparison
+- **Part VIII — Testing and Experiment Lab Manual**
+  - Chapter 28: Experiment 1 — Bounded Queue Saturation
+  - Chapter 29: Experiment 2 — Slow Client Exhaustion
+  - Chapter 30: Experiment 3 — Concurrent Throughput and Latency Scaling
+  - Chapter 31: Experiment 4 — Connection Lifecycle and Graceful Shutdown
+  - Chapter 32: Experiment 5 — TCP Fragmentation and HTTP Parser Behaviour
+  - Chapter 33: Experiment 6 — Worker and Queue Configuration Sweep
+- **Part IX — Engineering Analysis and Critical Thinking**
+  - Chapter 34: What Our Experiments Actually Proved (Proven / Strongly Supported / Hypotheses / Corrections)
+- **Part X — Complete Source Code Appendices**
+  - Appendix A: Complete Go Source Code (`Go server/main.go`, `Go server/bench/bench.go`, `experiments/phase-2/http-bench/main.go`)
+  - Appendix B: Complete Rust Source Code (`rust-tcp-server/src/main.rs`, `rust-tcp-server/src/http.rs`, `rust-tcp-server/Cargo.toml`)
+- **Part XI — Understanding Checks & Answer Key**
+  - Appendix C: Chapter Review Answer Key & Explanations
+- **Part XII — Glossary and Quick Technical Reference**
+  - Appendix D: Complete Engineering Glossary & Go/Rust API + CLI Quick Reference

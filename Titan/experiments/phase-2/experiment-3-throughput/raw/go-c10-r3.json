@@ -1,0 +1,24 @@
+{
+  "label": "go-c10-r3",
+  "addr": "127.0.0.1:8081",
+  "method": "GET",
+  "path": "/fast",
+  "total": 1500,
+  "concurrency": 10,
+  "successful": 1500,
+  "failed": 0,
+  "status_counts": {
+    "200": 1500
+  },
+  "error_counts": {},
+  "duration_sec": 0.077177125,
+  "throughput_rps": 19435.810805339017,
+  "min_ms": 0.122,
+  "avg_ms": 0.504,
+  "stddev_ms": 0.198,
+  "p50_ms": 0.434,
+  "p90_ms": 0.777,
+  "p95_ms": 0.85,
+  "p99_ms": 1.125,
+  "max_ms": 1.339
+}

@@ -1,0 +1,190 @@
+Rust HTTP server listening on 127.0.0.1:8082
+Workers: 50
+Queue capacity: 100
+Accepted connection: 127.0.0.1:63744
+HTTP parsing error: unexpected EOF while reading line
+Accepted connection: 127.0.0.1:63745
+Accepted connection: 127.0.0.1:63746
+Accepted connection: 127.0.0.1:63747
+Accepted connection: 127.0.0.1:63748
+Accepted connection: 127.0.0.1:63749
+Accepted connection: 127.0.0.1:63750
+Accepted connection: 127.0.0.1:63751
+Accepted connection: 127.0.0.1:63752
+Accepted connection: 127.0.0.1:63753
+Accepted connection: 127.0.0.1:63754
+Accepted connection: 127.0.0.1:63755
+Accepted connection: 127.0.0.1:63756
+Accepted connection: 127.0.0.1:63757
+Accepted connection: 127.0.0.1:63758
+Accepted connection: 127.0.0.1:63759
+Accepted connection: 127.0.0.1:63760
+Accepted connection: 127.0.0.1:63761
+Accepted connection: 127.0.0.1:63762
+Accepted connection: 127.0.0.1:63763
+Accepted connection: 127.0.0.1:63764
+Accepted connection: 127.0.0.1:63765
+Accepted connection: 127.0.0.1:63766
+Accepted connection: 127.0.0.1:63767
+Accepted connection: 127.0.0.1:63768
+Accepted connection: 127.0.0.1:63769
+Accepted connection: 127.0.0.1:63770
+Accepted connection: 127.0.0.1:63771
+Accepted connection: 127.0.0.1:63772
+Accepted connection: 127.0.0.1:63773
+Accepted connection: 127.0.0.1:63774
+Accepted connection: 127.0.0.1:63775
+Accepted connection: 127.0.0.1:63776
+Accepted connection: 127.0.0.1:63777
+Accepted connection: 127.0.0.1:63778
+Accepted connection: 127.0.0.1:63779
+Accepted connection: 127.0.0.1:63780
+Accepted connection: 127.0.0.1:63781
+Accepted connection: 127.0.0.1:63782
+Accepted connection: 127.0.0.1:63783
+Accepted connection: 127.0.0.1:63784
+Accepted connection: 127.0.0.1:63785
+Accepted connection: 127.0.0.1:63786
+Accepted connection: 127.0.0.1:63787
+Accepted connection: 127.0.0.1:63788
+Accepted connection: 127.0.0.1:63789
+Accepted connection: 127.0.0.1:63790
+Accepted connection: 127.0.0.1:63791
+Accepted connection: 127.0.0.1:63792
+Accepted connection: 127.0.0.1:63793
+Accepted connection: 127.0.0.1:63794
+Accepted connection: 127.0.0.1:63799
+Accepted connection: 127.0.0.1:63800
+Accepted connection: 127.0.0.1:63801
+Accepted connection: 127.0.0.1:63802
+Accepted connection: 127.0.0.1:63803
+Accepted connection: 127.0.0.1:63804
+Accepted connection: 127.0.0.1:63805
+Accepted connection: 127.0.0.1:63806
+Accepted connection: 127.0.0.1:63807
+Accepted connection: 127.0.0.1:63808
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+Request: GET /fast HTTP/1.1
+HTTP parsing error: Request: GET /fast HTTP/1.1
+unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+Request: GET /fast HTTP/1.1
+Request: GET /fast HTTP/1.1
+Request: GET /fast HTTP/1.1
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+Request: GET /fast HTTP/1.1
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+Request: GET /fast HTTP/1.1
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+Request: GET /fast HTTP/1.1
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+Request: GET /fast HTTP/1.1
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+Request: GET /fast HTTP/1.1
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+HTTP parsing error: unexpected EOF while reading line
+Accepted connection: 127.0.0.1:63849
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:63851
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:63852
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:63853
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:63854
+Request: GET /fast HTTP/1.1
+
+Shutdown signal received.
+Stopping accept loop.
+Waiting for workers to finish.
+Worker 20 stopped.
+Worker 18 stopped.
+Worker 24 stopped.
+Worker 6 stopped.
+Worker 21 stopped.
+Worker 26 stopped.
+Worker 28 stopped.
+Worker 23 stopped.
+Worker 30 stopped.
+Worker 31 stopped.
+Worker 33 stopped.
+Worker 38 stopped.
+Worker 41 stopped.
+Worker 43 stopped.
+Worker 46 stopped.
+Worker 13 stopped.
+Worker 3 stopped.
+Worker 9 stopped.
+Worker 40 stopped.
+Worker 27 stopped.
+Worker 10 stopped.
+Worker 47 stopped.
+Worker 5 stopped.
+Worker 25 stopped.
+Worker 34 stopped.
+Worker 48 stopped.
+Worker 39 stopped.
+Worker 45 stopped.
+Worker 1 stopped.
+Worker 11 stopped.
+Worker 37 stopped.
+Worker 16 stopped.
+Worker 35 stopped.
+Worker 7 stopped.
+Worker 4 stopped.
+Worker 44 stopped.
+Worker 36 stopped.
+Worker 22 stopped.
+Worker 2 stopped.
+Worker 8 stopped.
+Worker 32 stopped.
+Worker 29 stopped.
+Worker 14 stopped.
+Worker 42 stopped.
+Worker 15 stopped.
+Worker 49 stopped.
+Worker 12 stopped.
+Worker 17 stopped.
+Worker 0 stopped.
+Worker 19 stopped.
+Server shutdown complete.

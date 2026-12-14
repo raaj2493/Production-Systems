@@ -1,0 +1,26 @@
+{
+  "label": "go-c150-r2",
+  "addr": "127.0.0.1:8081",
+  "method": "GET",
+  "path": "/fast",
+  "total": 1500,
+  "concurrency": 150,
+  "successful": 1473,
+  "failed": 27,
+  "status_counts": {
+    "200": 1473
+  },
+  "error_counts": {
+    "conn_reset": 27
+  },
+  "duration_sec": 0.077006375,
+  "throughput_rps": 19128.28645680309,
+  "min_ms": 2.547,
+  "avg_ms": 7.499,
+  "stddev_ms": 2.682,
+  "p50_ms": 6.863,
+  "p90_ms": 11.691,
+  "p95_ms": 12.191,
+  "p99_ms": 13.896,
+  "max_ms": 15.592
+}

@@ -1,0 +1,24 @@
+{
+  "label": "rust-c75-r1",
+  "addr": "127.0.0.1:8082",
+  "method": "GET",
+  "path": "/fast",
+  "total": 1500,
+  "concurrency": 75,
+  "successful": 1500,
+  "failed": 0,
+  "status_counts": {
+    "200": 1500
+  },
+  "error_counts": {},
+  "duration_sec": 0.136756209,
+  "throughput_rps": 10968.423378860993,
+  "min_ms": 1.866,
+  "avg_ms": 6.589,
+  "stddev_ms": 8.096,
+  "p50_ms": 4.394,
+  "p90_ms": 8.212,
+  "p95_ms": 20.516,
+  "p99_ms": 44.908,
+  "max_ms": 46.997
+}

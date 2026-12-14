@@ -1,0 +1,25 @@
+========== TITAN TCP BENCHMARK ==========
+Label:          go
+Address:        127.0.0.1:8083
+Payload:        128 bytes
+Concurrency:    25
+Timeout:        10s
+Client:         go1.25.5 darwin/arm64 GOMAXPROCS=8
+-----------------------------------------
+Total:          10000
+Successful:     10000
+Failed:         0
+Duration:       0.394 s
+Throughput:     25361.91 req/s
+-----------------------------------------
+Latency (ms, successful requests)
+min:            0.160
+avg:            0.981
+stddev:         0.508
+p50:            0.904
+p90:            1.231
+p95:            1.602
+p99:            3.045
+p99.9:          6.572
+max:            15.197
+=========================================

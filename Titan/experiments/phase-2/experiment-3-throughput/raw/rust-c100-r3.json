@@ -1,0 +1,24 @@
+{
+  "label": "rust-c100-r3",
+  "addr": "127.0.0.1:8082",
+  "method": "GET",
+  "path": "/fast",
+  "total": 1500,
+  "concurrency": 100,
+  "successful": 1500,
+  "failed": 0,
+  "status_counts": {
+    "200": 1500
+  },
+  "error_counts": {},
+  "duration_sec": 0.480885916,
+  "throughput_rps": 3119.242943268066,
+  "min_ms": 2.581,
+  "avg_ms": 30.291,
+  "stddev_ms": 29.976,
+  "p50_ms": 20.518,
+  "p90_ms": 76.251,
+  "p95_ms": 108.329,
+  "p99_ms": 139.571,
+  "max_ms": 199.57
+}

@@ -1,0 +1,122 @@
+{
+  "disconnects": [
+    {
+      "server": "go",
+      "scenario": "1_disconnect_no_data",
+      "client_action": "close_immediate",
+      "observed": "clean_close"
+    },
+    {
+      "server": "go",
+      "scenario": "2_disconnect_request_line",
+      "client_action": "sent_7B_close",
+      "observed": "clean_close"
+    },
+    {
+      "server": "go",
+      "scenario": "3_disconnect_headers",
+      "client_action": "partial_headers_close",
+      "observed": "clean_close"
+    },
+    {
+      "server": "go",
+      "scenario": "4_disconnect_body",
+      "client_action": "5_of_50B_close",
+      "observed": "clean_close"
+    },
+    {
+      "server": "go",
+      "scenario": "5_disconnect_reading_response",
+      "client_action": "read_8B_close",
+      "observed": "HTTP/1.1"
+    },
+    {
+      "server": "go",
+      "scenario": "post_disconnect_health",
+      "client_action": "GET /fast",
+      "observed": "status=200 err=None"
+    },
+    {
+      "server": "go",
+      "scenario": "clean_shutdown_after_disconnects",
+      "client_action": "SIGINT",
+      "observed": "duration_s=0.005 rc=0"
+    },
+    {
+      "server": "rust",
+      "scenario": "1_disconnect_no_data",
+      "client_action": "close_immediate",
+      "observed": "clean_close"
+    },
+    {
+      "server": "rust",
+      "scenario": "2_disconnect_request_line",
+      "client_action": "sent_7B_close",
+      "observed": "clean_close"
+    },
+    {
+      "server": "rust",
+      "scenario": "3_disconnect_headers",
+      "client_action": "partial_headers_close",
+      "observed": "clean_close"
+    },
+    {
+      "server": "rust",
+      "scenario": "4_disconnect_body",
+      "client_action": "5_of_50B_close",
+      "observed": "clean_close"
+    },
+    {
+      "server": "rust",
+      "scenario": "5_disconnect_reading_response",
+      "client_action": "read_8B_close",
+      "observed": "HTTP/1.1"
+    },
+    {
+      "server": "rust",
+      "scenario": "post_disconnect_health",
+      "client_action": "GET /fast",
+      "observed": "status=200 err=None"
+    },
+    {
+      "server": "rust",
+      "scenario": "clean_shutdown_after_disconnects",
+      "client_action": "SIGINT",
+      "observed": "duration_s=0.003 rc=0"
+    }
+  ],
+  "shutdown": [
+    {
+      "server": "go",
+      "scenario": "6_sigint_with_active_connections",
+      "active_clients": 5,
+      "shutdown_duration_s": 4.754,
+      "returncode": 0,
+      "restarted_ok": true
+    },
+    {
+      "server": "go",
+      "scenario": "7_sigint_with_queued_connections",
+      "queued_requests": 10,
+      "queued_completed_200": 10,
+      "shutdown_duration_s": 0.307,
+      "returncode": 0
+    },
+    {
+      "server": "rust",
+      "scenario": "6_sigint_with_active_connections",
+      "active_clients": 5,
+      "shutdown_duration_s": 29.755,
+      "returncode": 0,
+      "restarted_ok": true
+    },
+    {
+      "server": "rust",
+      "scenario": "7_sigint_with_queued_connections",
+      "queued_requests": 10,
+      "queued_completed_200": 10,
+      "shutdown_duration_s": 0.312,
+      "returncode": 0
+    }
+  ]
+}

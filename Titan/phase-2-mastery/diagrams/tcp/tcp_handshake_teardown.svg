@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="774" height="330" viewBox="0 0 774 330" style="background:#ffffff;font-family:-apple-system,BlinkMacSystemFont,Helvetica Neue,Arial,sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="772" height="328" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="18" y="26" fill="#0f172a" font-size="14" font-weight="700">Figure 3.1: TCP Three-Way Handshake, Graceful FIN Teardown, and Abrupt RST</text>
+  <line x1="18" y1="35" x2="756" y2="35" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="190" y="54" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="700">A. 3-Way Handshake &amp; 4-Way FIN Teardown</text>
+  <rect x="30" y="62" width="95" height="28" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="77.5" y="80.0" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="600">Client</text>
+  <rect x="255" y="62" width="95" height="28" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="302.5" y="80.0" text-anchor="middle" fill="#0f172a" font-size="11" font-weight="600">Server</text>
+  <line x1="77" y1="90" x2="77" y2="310" stroke="#94a3b8" stroke-dasharray="4,3"/>
+  <line x1="302" y1="90" x2="302" y2="310" stroke="#94a3b8" stroke-dasharray="4,3"/>
+  <line x1="77" y1="108" x2="302" y2="122" stroke="#0284c7" stroke-width="1.6" marker-end="url(#arr-blue)"/>
+  <text x="189.5" y="109.0" text-anchor="middle" fill="#0284c7" font-size="10" font-weight="600">1. SYN (seq=x)</text>
+  <line x1="302" y1="138" x2="77" y2="152" stroke="#ea580c" stroke-width="1.6" marker-end="url(#arr-orange)"/>
+  <text x="189.5" y="139.0" text-anchor="middle" fill="#ea580c" font-size="10" font-weight="600">2. SYN-ACK (seq=y, ack=x+1)</text>
+  <line x1="77" y1="168" x2="302" y2="182" stroke="#0284c7" stroke-width="1.6" marker-end="url(#arr-blue)"/>
+  <text x="189.5" y="169.0" text-anchor="middle" fill="#0284c7" font-size="10" font-weight="600">3. ACK (ack=y+1) [ESTABLISHED]</text>
+  <line x1="302" y1="215" x2="77" y2="229" stroke="#dc2626" stroke-width="1.6" marker-end="url(#arr-red)"/>
+  <text x="189.5" y="216.0" text-anchor="middle" fill="#dc2626" font-size="10" font-weight="600">FIN (Server closes: Connection: close)</text>
+  <line x1="77" y1="245" x2="302" y2="259" stroke="#0284c7" stroke-width="1.6" marker-end="url(#arr-blue)"/>
+  <text x="189.5" y="246.0" text-anchor="middle" fill="#0284c7" font-size="10" font-weight="600">ACK (Client half-closed)</text>
+  <line x1="77" y1="275" x2="302" y2="289" stroke="#0284c7" stroke-width="1.6" marker-end="url(#arr-blue)"/>
+  <text x="189.5" y="276.0" text-anchor="middle" fill="#0284c7" font-size="10" font-weight="600">FIN (Client closes)</text>
+  <line x1="302" y1="298" x2="77" y2="308" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+  <text x="189.5" y="314.0" text-anchor="middle" fill="#64748b" font-size="10" font-weight="600">ACK → TIME_WAIT (2×MSL = 30s)</text>
+  <text x="580" y="54" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="700">B. Graceful FIN vs Abrupt RST (Exp 1 &amp; 5)</text>
+  <rect x="405" y="68" width="345" height="106" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="577.5" y="86" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="700">FIN (Graceful Teardown)</text>
+  <text x="577.5" y="102" text-anchor="middle" fill="#475569" font-size="10">Flushes pending send buffer before closing.</text>
+  <text x="577.5" y="116" text-anchor="middle" fill="#475569" font-size="10">Client reads full HTTP 503/400 response, then sees EOF (0 bytes).</text>
+  <text x="577.5" y="130" text-anchor="middle" fill="#475569" font-size="10">Transitions through FIN_WAIT_1/2 and TIME_WAIT.</text>
+  <rect x="405" y="192" width="345" height="118" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="577.5" y="210" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="700">RST (Immediate Abort — ECONNRESET)</text>
+  <text x="577.5" y="226" text-anchor="middle" fill="#475569" font-size="10">Triggered when server calls close() with unread client bytes</text>
+  <text x="577.5" y="240" text-anchor="middle" fill="#475569" font-size="10">still sitting in kernel receive buffer (e.g., 503 during active</text>
+  <text x="577.5" y="254" text-anchor="middle" fill="#475569" font-size="10">GET /fast probe, or Go oversized 4.5 KB line abort).</text>
+  <text x="577.5" y="268" text-anchor="middle" fill="#475569" font-size="10">Kernel discards client receive buffer -&gt; ConnectionResetError!</text>
+
+</svg>

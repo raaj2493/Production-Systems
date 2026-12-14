@@ -1,0 +1,24 @@
+{
+  "label": "go-w50-q25-c100",
+  "addr": "127.0.0.1:8081",
+  "method": "GET",
+  "path": "/fast",
+  "total": 1000,
+  "concurrency": 100,
+  "successful": 1000,
+  "failed": 0,
+  "status_counts": {
+    "200": 1000
+  },
+  "error_counts": {},
+  "duration_sec": 0.053967625,
+  "throughput_rps": 18529.62771661714,
+  "min_ms": 2.439,
+  "avg_ms": 5.192,
+  "stddev_ms": 1.633,
+  "p50_ms": 4.523,
+  "p90_ms": 7.647,
+  "p95_ms": 7.838,
+  "p99_ms": 8.004,
+  "max_ms": 8.747
+}

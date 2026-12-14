@@ -1,0 +1,28 @@
+{
+  "label": "go-w10-q50-c100",
+  "addr": "127.0.0.1:8081",
+  "method": "GET",
+  "path": "/fast",
+  "total": 1000,
+  "concurrency": 100,
+  "successful": 808,
+  "failed": 192,
+  "status_counts": {
+    "200": 808,
+    "503": 53
+  },
+  "error_counts": {
+    "conn_reset": 139,
+    "http_503": 53
+  },
+  "duration_sec": 0.242783084,
+  "throughput_rps": 3328.073713735344,
+  "min_ms": 1.77,
+  "avg_ms": 25.746,
+  "stddev_ms": 30.36,
+  "p50_ms": 9.839,
+  "p90_ms": 66.414,
+  "p95_ms": 115.093,
+  "p99_ms": 131.906,
+  "max_ms": 148.953
+}

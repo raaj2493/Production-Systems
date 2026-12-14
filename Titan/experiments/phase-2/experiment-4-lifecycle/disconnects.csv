@@ -1,0 +1,15 @@
+server,scenario,client_action,observed
+go,1_disconnect_no_data,close_immediate,clean_close
+go,2_disconnect_request_line,sent_7B_close,clean_close
+go,3_disconnect_headers,partial_headers_close,clean_close
+go,4_disconnect_body,5_of_50B_close,clean_close
+go,5_disconnect_reading_response,read_8B_close,HTTP/1.1
+go,post_disconnect_health,GET /fast,status=200 err=None
+go,clean_shutdown_after_disconnects,SIGINT,duration_s=0.005 rc=0
+rust,1_disconnect_no_data,close_immediate,clean_close
+rust,2_disconnect_request_line,sent_7B_close,clean_close
+rust,3_disconnect_headers,partial_headers_close,clean_close
+rust,4_disconnect_body,5_of_50B_close,clean_close
+rust,5_disconnect_reading_response,read_8B_close,HTTP/1.1
+rust,post_disconnect_health,GET /fast,status=200 err=None
+rust,clean_shutdown_after_disconnects,SIGINT,duration_s=0.003 rc=0

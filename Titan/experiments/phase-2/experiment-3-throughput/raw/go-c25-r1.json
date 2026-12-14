@@ -1,0 +1,24 @@
+{
+  "label": "go-c25-r1",
+  "addr": "127.0.0.1:8081",
+  "method": "GET",
+  "path": "/fast",
+  "total": 1500,
+  "concurrency": 25,
+  "successful": 1500,
+  "failed": 0,
+  "status_counts": {
+    "200": 1500
+  },
+  "error_counts": {},
+  "duration_sec": 0.073278875,
+  "throughput_rps": 20469.746567479375,
+  "min_ms": 0.322,
+  "avg_ms": 1.201,
+  "stddev_ms": 0.403,
+  "p50_ms": 1.064,
+  "p90_ms": 1.784,
+  "p95_ms": 1.855,
+  "p99_ms": 2.596,
+  "max_ms": 3.293
+}

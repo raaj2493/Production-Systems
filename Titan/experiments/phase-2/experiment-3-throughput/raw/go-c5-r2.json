@@ -1,0 +1,24 @@
+{
+  "label": "go-c5-r2",
+  "addr": "127.0.0.1:8081",
+  "method": "GET",
+  "path": "/fast",
+  "total": 1500,
+  "concurrency": 5,
+  "successful": 1500,
+  "failed": 0,
+  "status_counts": {
+    "200": 1500
+  },
+  "error_counts": {},
+  "duration_sec": 0.092693667,
+  "throughput_rps": 16182.335304525175,
+  "min_ms": 0.11,
+  "avg_ms": 0.3,
+  "stddev_ms": 0.333,
+  "p50_ms": 0.242,
+  "p90_ms": 0.379,
+  "p95_ms": 0.501,
+  "p99_ms": 1.67,
+  "max_ms": 5.489
+}

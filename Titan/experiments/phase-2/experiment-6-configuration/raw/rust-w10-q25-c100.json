@@ -1,0 +1,28 @@
+{
+  "label": "rust-w10-q25-c100",
+  "addr": "127.0.0.1:8082",
+  "method": "GET",
+  "path": "/fast",
+  "total": 1000,
+  "concurrency": 100,
+  "successful": 796,
+  "failed": 204,
+  "status_counts": {
+    "200": 796,
+    "503": 203
+  },
+  "error_counts": {
+    "conn_reset": 1,
+    "http_503": 203
+  },
+  "duration_sec": 1.3353334590000001,
+  "throughput_rps": 596.1057851393207,
+  "min_ms": 3.357,
+  "avg_ms": 100.264,
+  "stddev_ms": 121.52,
+  "p50_ms": 25.416,
+  "p90_ms": 321.749,
+  "p95_ms": 336.229,
+  "p99_ms": 386.843,
+  "max_ms": 535.508
+}

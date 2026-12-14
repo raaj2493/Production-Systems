@@ -1,0 +1,24 @@
+{
+  "label": "go-w10-q100-c100",
+  "addr": "127.0.0.1:8081",
+  "method": "GET",
+  "path": "/fast",
+  "total": 1000,
+  "concurrency": 100,
+  "successful": 1000,
+  "failed": 0,
+  "status_counts": {
+    "200": 1000
+  },
+  "error_counts": {},
+  "duration_sec": 0.168703792,
+  "throughput_rps": 5927.549038138989,
+  "min_ms": 2.621,
+  "avg_ms": 15.386,
+  "stddev_ms": 9.077,
+  "p50_ms": 13.147,
+  "p90_ms": 26.786,
+  "p95_ms": 30.13,
+  "p99_ms": 40.336,
+  "max_ms": 53.131
+}

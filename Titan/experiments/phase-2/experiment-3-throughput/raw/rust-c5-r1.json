@@ -1,0 +1,24 @@
+{
+  "label": "rust-c5-r1",
+  "addr": "127.0.0.1:8082",
+  "method": "GET",
+  "path": "/fast",
+  "total": 1500,
+  "concurrency": 5,
+  "successful": 1500,
+  "failed": 0,
+  "status_counts": {
+    "200": 1500
+  },
+  "error_counts": {},
+  "duration_sec": 0.082361042,
+  "throughput_rps": 18212.494203266637,
+  "min_ms": 0.105,
+  "avg_ms": 0.266,
+  "stddev_ms": 0.129,
+  "p50_ms": 0.244,
+  "p90_ms": 0.356,
+  "p95_ms": 0.399,
+  "p99_ms": 0.65,
+  "max_ms": 2.236
+}

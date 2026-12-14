@@ -1,0 +1,302 @@
+{
+  "matrix": [
+    {
+      "server": "go",
+      "scenario": "no_data",
+      "slow_clients": 5,
+      "healthy_sent": 10,
+      "healthy_ok": 10,
+      "healthy_failed": 0,
+      "healthy_p50_ms": 2.123,
+      "healthy_p99_ms": 5.419,
+      "recovery_ok": 5
+    },
+    {
+      "server": "go",
+      "scenario": "no_data",
+      "slow_clients": 25,
+      "healthy_sent": 10,
+      "healthy_ok": 10,
+      "healthy_failed": 0,
+      "healthy_p50_ms": 1.393,
+      "healthy_p99_ms": 1.79,
+      "recovery_ok": 5
+    },
+    {
+      "server": "go",
+      "scenario": "no_data",
+      "slow_clients": 50,
+      "healthy_sent": 10,
+      "healthy_ok": 0,
+      "healthy_failed": 10,
+      "healthy_p50_ms": 0.0,
+      "healthy_p99_ms": 0.0,
+      "recovery_ok": 5
+    },
+    {
+      "server": "go",
+      "scenario": "partial_line",
+      "slow_clients": 5,
+      "healthy_sent": 10,
+      "healthy_ok": 10,
+      "healthy_failed": 0,
+      "healthy_p50_ms": 0.866,
+      "healthy_p99_ms": 2.007,
+      "recovery_ok": 5
+    },
+    {
+      "server": "go",
+      "scenario": "partial_line",
+      "slow_clients": 25,
+      "healthy_sent": 10,
+      "healthy_ok": 10,
+      "healthy_failed": 0,
+      "healthy_p50_ms": 1.817,
+      "healthy_p99_ms": 2.69,
+      "recovery_ok": 5
+    },
+    {
+      "server": "go",
+      "scenario": "partial_line",
+      "slow_clients": 50,
+      "healthy_sent": 10,
+      "healthy_ok": 0,
+      "healthy_failed": 10,
+      "healthy_p50_ms": 0.0,
+      "healthy_p99_ms": 0.0,
+      "recovery_ok": 5
+    },
+    {
+      "server": "go",
+      "scenario": "incomplete_headers",
+      "slow_clients": 5,
+      "healthy_sent": 10,
+      "healthy_ok": 10,
+      "healthy_failed": 0,
+      "healthy_p50_ms": 1.101,
+      "healthy_p99_ms": 1.861,
+      "recovery_ok": 5
+    },
+    {
+      "server": "go",
+      "scenario": "incomplete_headers",
+      "slow_clients": 25,
+      "healthy_sent": 10,
+      "healthy_ok": 10,
+      "healthy_failed": 0,
+      "healthy_p50_ms": 3.13,
+      "healthy_p99_ms": 6.225,
+      "recovery_ok": 5
+    },
+    {
+      "server": "go",
+      "scenario": "incomplete_headers",
+      "slow_clients": 50,
+      "healthy_sent": 10,
+      "healthy_ok": 0,
+      "healthy_failed": 10,
+      "healthy_p50_ms": 0.0,
+      "healthy_p99_ms": 0.0,
+      "recovery_ok": 5
+    },
+    {
+      "server": "go",
+      "scenario": "slow_body",
+      "slow_clients": 5,
+      "healthy_sent": 10,
+      "healthy_ok": 10,
+      "healthy_failed": 0,
+      "healthy_p50_ms": 1.416,
+      "healthy_p99_ms": 2.287,
+      "recovery_ok": 5
+    },
+    {
+      "server": "go",
+      "scenario": "slow_body",
+      "slow_clients": 25,
+      "healthy_sent": 10,
+      "healthy_ok": 10,
+      "healthy_failed": 0,
+      "healthy_p50_ms": 1.15,
+      "healthy_p99_ms": 2.361,
+      "recovery_ok": 5
+    },
+    {
+      "server": "go",
+      "scenario": "slow_body",
+      "slow_clients": 50,
+      "healthy_sent": 10,
+      "healthy_ok": 0,
+      "healthy_failed": 10,
+      "healthy_p50_ms": 0.0,
+      "healthy_p99_ms": 0.0,
+      "recovery_ok": 5
+    },
+    {
+      "server": "rust",
+      "scenario": "no_data",
+      "slow_clients": 5,
+      "healthy_sent": 10,
+      "healthy_ok": 10,
+      "healthy_failed": 0,
+      "healthy_p50_ms": 1.204,
+      "healthy_p99_ms": 1.951,
+      "recovery_ok": 5
+    },
+    {
+      "server": "rust",
+      "scenario": "no_data",
+      "slow_clients": 25,
+      "healthy_sent": 10,
+      "healthy_ok": 10,
+      "healthy_failed": 0,
+      "healthy_p50_ms": 0.866,
+      "healthy_p99_ms": 1.393,
+      "recovery_ok": 5
+    },
+    {
+      "server": "rust",
+      "scenario": "no_data",
+      "slow_clients": 50,
+      "healthy_sent": 10,
+      "healthy_ok": 0,
+      "healthy_failed": 10,
+      "healthy_p50_ms": 0.0,
+      "healthy_p99_ms": 0.0,
+      "recovery_ok": 5
+    },
+    {
+      "server": "rust",
+      "scenario": "partial_line",
+      "slow_clients": 5,
+      "healthy_sent": 10,
+      "healthy_ok": 10,
+      "healthy_failed": 0,
+      "healthy_p50_ms": 1.059,
+      "healthy_p99_ms": 2.3,
+      "recovery_ok": 5
+    },
+    {
+      "server": "rust",
+      "scenario": "partial_line",
+      "slow_clients": 25,
+      "healthy_sent": 10,
+      "healthy_ok": 10,
+      "healthy_failed": 0,
+      "healthy_p50_ms": 1.289,
+      "healthy_p99_ms": 2.232,
+      "recovery_ok": 5
+    },
+    {
+      "server": "rust",
+      "scenario": "partial_line",
+      "slow_clients": 50,
+      "healthy_sent": 10,
+      "healthy_ok": 0,
+      "healthy_failed": 10,
+      "healthy_p50_ms": 0.0,
+      "healthy_p99_ms": 0.0,
+      "recovery_ok": 5
+    },
+    {
+      "server": "rust",
+      "scenario": "incomplete_headers",
+      "slow_clients": 5,
+      "healthy_sent": 10,
+      "healthy_ok": 10,
+      "healthy_failed": 0,
+      "healthy_p50_ms": 1.958,
+      "healthy_p99_ms": 4.534,
+      "recovery_ok": 5
+    },
+    {
+      "server": "rust",
+      "scenario": "incomplete_headers",
+      "slow_clients": 25,
+      "healthy_sent": 10,
+      "healthy_ok": 10,
+      "healthy_failed": 0,
+      "healthy_p50_ms": 1.095,
+      "healthy_p99_ms": 2.113,
+      "recovery_ok": 5
+    },
+    {
+      "server": "rust",
+      "scenario": "incomplete_headers",
+      "slow_clients": 50,
+      "healthy_sent": 10,
+      "healthy_ok": 0,
+      "healthy_failed": 10,
+      "healthy_p50_ms": 0.0,
+      "healthy_p99_ms": 0.0,
+      "recovery_ok": 5
+    },
+    {
+      "server": "rust",
+      "scenario": "slow_body",
+      "slow_clients": 5,
+      "healthy_sent": 10,
+      "healthy_ok": 10,
+      "healthy_failed": 0,
+      "healthy_p50_ms": 2.15,
+      "healthy_p99_ms": 3.771,
+      "recovery_ok": 5
+    },
+    {
+      "server": "rust",
+      "scenario": "slow_body",
+      "slow_clients": 25,
+      "healthy_sent": 10,
+      "healthy_ok": 10,
+      "healthy_failed": 0,
+      "healthy_p50_ms": 0.996,
+      "healthy_p99_ms": 1.671,
+      "recovery_ok": 5
+    },
+    {
+      "server": "rust",
+      "scenario": "slow_body",
+      "slow_clients": 50,
+      "healthy_sent": 10,
+      "healthy_ok": 0,
+      "healthy_failed": 10,
+      "healthy_p50_ms": 0.0,
+      "healthy_p99_ms": 0.0,
+      "recovery_ok": 5
+    }
+  ],
+  "timeouts": [
+    {
+      "scenario": "no_data",
+      "timed_out_at_client": false,
+      "elapsed_s": 5.002,
+      "drips_sent": 0,
+      "response": "",
+      "server": "go"
+    },
+    {
+      "scenario": "slow_body",
+      "error": "ConnectionResetError: [Errno 54] Connection reset by peer",
+      "elapsed_s": 6.016,
+      "drips_sent": 5,
+      "response": "",
+      "server": "go"
+    },
+    {
+      "scenario": "no_data",
+      "timed_out_at_client": false,
+      "elapsed_s": 30.002,
+      "drips_sent": 0,
+      "response": "HTTP/1.1 408 Request Timeout\r\nContent-Type: text/plain\r\nContent-Length: 16\r\nConnection: close\r\n\r\nRequest Timeout\n",
+      "server": "rust"
+    },
+    {
+      "scenario": "slow_body",
+      "timed_out_at_client": false,
+      "elapsed_s": 40.034,
+      "drips_sent": 10,
+      "response": "HTTP/1.1 408 Request Timeout\r\nContent-Type: text/plain\r\nContent-Length: 16\r\nConnection: close\r\n\r\nRequest Timeout\n",
+      "server": "rust"
+    }
+  ]
+}

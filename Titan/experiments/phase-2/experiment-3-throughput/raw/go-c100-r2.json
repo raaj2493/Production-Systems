@@ -1,0 +1,24 @@
+{
+  "label": "go-c100-r2",
+  "addr": "127.0.0.1:8081",
+  "method": "GET",
+  "path": "/fast",
+  "total": 1500,
+  "concurrency": 100,
+  "successful": 1500,
+  "failed": 0,
+  "status_counts": {
+    "200": 1500
+  },
+  "error_counts": {},
+  "duration_sec": 0.42218125,
+  "throughput_rps": 3552.976357903152,
+  "min_ms": 1.329,
+  "avg_ms": 26.334,
+  "stddev_ms": 23.154,
+  "p50_ms": 20.439,
+  "p90_ms": 56.33,
+  "p95_ms": 62.649,
+  "p99_ms": 110.345,
+  "max_ms": 177.252
+}

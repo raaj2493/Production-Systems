@@ -1,0 +1,11 @@
+date:      Mon Dec 14 14:33:57 IST 2026
+os:        macOS 27.2.1 (arm64)
+cpu:       Apple M2 (8 cores)
+memory:    8 GB
+go:        go version go1.25.5 darwin/arm64
+rustc:     rustc 1.100.1 (20ddd0171 2026-11-25)
+somaxconn: 128
+ports:     49152-65535
+tcp.msl:   15000 ms
+power:     Now drawing from 'Battery Power'
+params:    ROUNDS=3 N=10000 C=25 PAYLOAD=128 TIMEOUT=10s WARMUP=1000

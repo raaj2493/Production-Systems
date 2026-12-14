@@ -1,0 +1,5 @@
+server,scenario,active_clients,queued_requests,queued_completed_200,shutdown_duration_s,returncode,restarted_ok
+go,6_sigint_with_active_connections,5,,,4.754,0,True
+go,7_sigint_with_queued_connections,,10,10,0.307,0,
+rust,6_sigint_with_active_connections,5,,,29.755,0,True
+rust,7_sigint_with_queued_connections,,10,10,0.312,0,

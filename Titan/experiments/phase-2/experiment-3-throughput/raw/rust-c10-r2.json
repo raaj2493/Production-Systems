@@ -1,0 +1,24 @@
+{
+  "label": "rust-c10-r2",
+  "addr": "127.0.0.1:8082",
+  "method": "GET",
+  "path": "/fast",
+  "total": 1500,
+  "concurrency": 10,
+  "successful": 1500,
+  "failed": 0,
+  "status_counts": {
+    "200": 1500
+  },
+  "error_counts": {},
+  "duration_sec": 0.072104334,
+  "throughput_rps": 20803.1877806402,
+  "min_ms": 0.171,
+  "avg_ms": 0.471,
+  "stddev_ms": 0.18,
+  "p50_ms": 0.405,
+  "p90_ms": 0.708,
+  "p95_ms": 0.778,
+  "p99_ms": 1.082,
+  "max_ms": 1.63
+}

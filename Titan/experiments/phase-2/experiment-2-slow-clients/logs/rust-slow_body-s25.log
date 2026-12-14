@@ -1,0 +1,140 @@
+Rust HTTP server listening on 127.0.0.1:8082
+Workers: 50
+Queue capacity: 100
+Accepted connection: 127.0.0.1:64305
+HTTP parsing error: unexpected EOF while reading line
+Accepted connection: 127.0.0.1:64306
+Accepted connection: 127.0.0.1:64307
+Accepted connection: 127.0.0.1:64308
+Accepted connection: 127.0.0.1:64309
+Accepted connection: 127.0.0.1:64311
+Accepted connection: 127.0.0.1:64310
+Accepted connection: 127.0.0.1:64312
+Accepted connection: 127.0.0.1:64313
+Accepted connection: 127.0.0.1:64314
+Accepted connection: 127.0.0.1:64315
+Accepted connection: 127.0.0.1:64316
+Accepted connection: 127.0.0.1:64317
+Accepted connection: 127.0.0.1:64318
+Accepted connection: 127.0.0.1:64319
+Accepted connection: 127.0.0.1:64320
+Accepted connection: 127.0.0.1:64321
+Accepted connection: 127.0.0.1:64322
+Accepted connection: 127.0.0.1:64323
+Accepted connection: 127.0.0.1:64324
+Accepted connection: 127.0.0.1:64325
+Accepted connection: 127.0.0.1:64326
+Accepted connection: 127.0.0.1:64327
+Accepted connection: 127.0.0.1:64328
+Accepted connection: 127.0.0.1:64329
+Accepted connection: 127.0.0.1:64330
+Accepted connection: 127.0.0.1:64336
+Accepted connection: 127.0.0.1:64337
+Accepted connection: 127.0.0.1:64338
+Accepted connection: 127.0.0.1:64339
+Request: GET /fast HTTP/1.1
+Request: GET /fast HTTP/1.1
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:64340
+Accepted connection: 127.0.0.1:64341
+Accepted connection: 127.0.0.1:64342
+Accepted connection: 127.0.0.1:64343
+Request: GET /fast HTTP/1.1
+Request: GET /fast HTTP/1.1
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:64344
+Request: GET /fast HTTP/1.1
+Request: GET /fast HTTP/1.1
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:64345
+Request: GET /fast HTTP/1.1
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+HTTP parsing error: failed to fill whole buffer
+Accepted connection: 127.0.0.1:64351
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:64352
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:64353
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:64354
+Request: GET /fast HTTP/1.1
+Accepted connection: 127.0.0.1:64355
+Request: GET /fast HTTP/1.1
+
+Shutdown signal received.
+Stopping accept loop.
+Waiting for workers to finish.
+Worker 41 stopped.
+Worker 44 stopped.
+Worker 45 stopped.
+Worker 43 stopped.
+Worker 47 stopped.
+Worker 48 stopped.
+Worker 49 stopped.
+Worker 42 stopped.
+Worker 46 stopped.
+Worker 30 stopped.
+Worker 32 stopped.
+Worker 31 stopped.
+Worker 35 stopped.
+Worker 26 stopped.
+Worker 2 stopped.
+Worker 27 stopped.
+Worker 16 stopped.
+Worker 33 stopped.
+Worker 18 stopped.
+Worker 29 stopped.
+Worker 5 stopped.
+Worker 6 stopped.
+Worker 17 stopped.
+Worker 14 stopped.
+Worker 7 stopped.
+Worker 4 stopped.
+Worker 10 stopped.
+Worker 34 stopped.
+Worker 19 stopped.
+Worker 11 stopped.
+Worker 23 stopped.
+Worker 28 stopped.
+Worker 20 stopped.
+Worker 24 stopped.
+Worker 21 stopped.
+Worker 3 stopped.
+Worker 9 stopped.
+Worker 13 stopped.
+Worker 8 stopped.
+Worker 25 stopped.
+Worker 1 stopped.
+Worker 22 stopped.
+Worker 0 stopped.
+Worker 15 stopped.
+Worker 12 stopped.
+Worker 37 stopped.
+Worker 38 stopped.
+Worker 39 stopped.
+Worker 36 stopped.
+Worker 40 stopped.
+Server shutdown complete.
